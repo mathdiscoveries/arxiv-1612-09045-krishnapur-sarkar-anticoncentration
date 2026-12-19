@@ -19,7 +19,7 @@
   "claims": [
     {
       "claim_id": "C1",
-      "informal_statement": "Second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2)).",
+      "informal_statement": "Supporting second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2)).",
       "lean_theorem": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
       "lean_statement_sha256": "3bacbd34d4bfbcd06fcc53a683fe98d760441cada96cddc7f928edb58e0bf9b7",
       "fidelity": "exact",

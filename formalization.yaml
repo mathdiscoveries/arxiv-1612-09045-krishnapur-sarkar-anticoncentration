@@ -95,9 +95,9 @@ alignment:
   namespace: "KrishnapurSarkarAnticoncentration"
   theorems:
     - name: "smallBall_secondMoment_bound"
-      informal: "Second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2))."
+      informal: "Supporting second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2))."
     - name: "relAntiConc_of_zeroMean_finiteSecondMoment"
-      informal: "Supporting sufficiency declaration generalizing Sodin's Theorem 7 (arXiv:1612.09045v2): every nondegenerate zero-mean law with finite second moment satisfies the parameterized relative anti-concentration inequality (A) without symmetry or sub-exponentiality."
+      informal: "Sufficiency theorem generalizing Sodin's Theorem 7 (arXiv:1612.09045v2): every nondegenerate zero-mean law with finite second moment satisfies the parameterized relative anti-concentration inequality (A) without symmetry or sub-exponentiality."
     - name: "relAntiConc_sqrtScale_absorbs_exp"
       informal: "Absorption of exp(-c gamma^2) at gamma = K sqrt(n) for every K >= 1/2 via rounding at t = 5 sqrt(n), establishing normalized Equation (1) (with unit-direction LCD) for every nondegenerate centered law with finite second moment."
     - name: "relAntiConc_sqrtScale_obstruction"

@@ -14,14 +14,14 @@ $$\mathbb{P}(|a \cdot X| \le |b \cdot X|) \le C\left(\|b\|_2 + \frac{1}{D_\gamma
 ### Main Results (5 of 5)
 
 1. **`relAntiConc_iff_zeroMean_finiteSecondMoment`** — Main Theorem: $(\exists C, c > 0,\; \text{SatisfiesRelAntiConc}\; \mu\; C\; c) \iff (\mathbb{E}[X_1^2] < \infty \land \mathbb{E}[X_1] = 0)$.
-2. **`smallBall_secondMoment_bound`** — Second-moment small-ball inequality (Equation (B)): under $\mathbb{E}[X_1^2] < \infty$ and $\mathbb{E}[X_1] = 0$, $\mathbb{E}[(1 + (v \cdot X)^2)\mathbf{1}_{|a \cdot X| \le h}] \le C(h + 1/D_\gamma(a) + e^{-c\gamma^2})$.
+2. **`relAntiConc_of_zeroMean_finiteSecondMoment`** — Sufficiency direction of the main theorem: every nondegenerate centered real law with finite second moment satisfies (A), removing both symmetry and sub-exponentiality from Sodin's Theorem 7 (`arXiv:1612.09045v2`).
 3. **`relAntiConc_sqrtScale_absorbs_exp`** — Absorption of $e^{-c\gamma^2}$ into $O(1/D_\gamma(a))$ at $\gamma = K\sqrt{n}$ ($K \ge 1/2$) via rounding at $t = 5\sqrt{n}$, establishing the normalized Equation (1) for every nondegenerate centered law with finite second moment.
 4. **`relAntiConc_sqrtScale_obstruction`** — Strong necessity & obstruction: if $\mu$ fails $\mathbb{E}[X_1^2] < \infty \land \mathbb{E}[X_1] = 0$, then at every scale $\gamma = K\sqrt{n}$ ($K > 0$) and for all $C, c > 0$, disjoint flat blocks violate both (A) and the normalized Equation (1).
 5. **`symmetricPowerLaw_refutes_conjecture`** — Explicit counterexample to the unrestricted normalized Conjecture (1): the probability measure with density $\frac{3}{4}|x|^{-5/2}\mathbf{1}_{|x| \ge 1}$ is nondegenerate, symmetric, integrable, and centered, yet has infinite second moment and fails `SatisfiesRelAntiConc` (combining with `relAntiConc_sqrtScale_obstruction` refutes the normalized Equation (1) at every scale $K > 0$).
 
 ### Supporting Compared Declarations (2 of 2)
 
-6. **`relAntiConc_of_zeroMean_finiteSecondMoment`** — Sufficiency direction of the main theorem: every nondegenerate centered real law with finite second moment satisfies (A), removing both symmetry and sub-exponentiality from Sodin's Theorem 7 (`arXiv:1612.09045v2`).
+6. **`smallBall_secondMoment_bound`** — Supporting second-moment small-ball inequality (Equation (B)): under $\mathbb{E}[X_1^2] < \infty$ and $\mathbb{E}[X_1] = 0$, $\mathbb{E}[(1 + (v \cdot X)^2)\mathbf{1}_{|a \cdot X| \le h}] \le C(h + 1/D_\gamma(a) + e^{-c\gamma^2})$, supplying the core weighted estimate used to prove sufficiency.
 7. **`relAntiConc_iIndepFun_eq_pi`** — General probability-space transfer from arbitrary $(\Omega, \mathbb{P})$ with `iIndepFun X ℙ` and common law $\mu$ to `Measure.pi (fun _ => μ)`.
 
 ## Prior Work and Antecedents
