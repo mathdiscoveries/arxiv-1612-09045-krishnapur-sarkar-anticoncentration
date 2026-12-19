@@ -1,0 +1,41 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)",
+  "description": "Standalone Lean 4.35 + Mathlib formalization proving 5 of 5 main results and 2 supporting declarations (7 of 7 compared declarations unconditionally; zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 7 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only): characterizing the nondegenerate real probability laws admitting the parameterized relative anti-concentration inequality of Krishnapur and Sarkar (arXiv:1612.09045v2, normalized Equation (1) with unit-direction LCD and Theorem 7) as precisely those with zero mean and finite second moment, proving absorption of exp(-c gamma^2) at gamma = K sqrt(n) for K >= 1/2, refuting the unrestricted normalized Conjecture (1) at every K > 0 whenever E[X^2] = infinity or E[X] != 0, and exhibiting the centered symmetric integrable counterexample density (3/4)|x|^{-5/2} on |x| >= 1. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "probability theory",
+    "anti-concentration",
+    "Littlewood-Offord",
+    "essential least common denominator",
+    "Fourier analysis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1612.09045",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.crma.2007.10.006",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

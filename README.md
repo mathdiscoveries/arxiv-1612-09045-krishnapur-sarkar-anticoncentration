@@ -1,0 +1,54 @@
+# Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur–Sarkar Conjecture (1)
+
+Pure-kernel Lean 4.35 + Mathlib formalization proving **5 of 5** main results and **2** supporting declarations (**7 of 7** compared declarations in `comparator.json`) unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the 7 Palomar Comparator `sorry` placeholders).
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## Formalized Declarations (`KrishnapurSarkarAnticoncentration`)
+
+Let $\mu$ be a nondegenerate probability measure on $\mathbb{R}$ (`IsNondegenerate μ`), and for $n \ge 1$, unit $a \in \mathbb{R}^n$, $b \in \mathbb{R}^n$, and $\gamma > 0$, define the essential least common denominator
+$$D_\gamma(a) = \inf\{t > 0 : \operatorname{dist}(ta, \mathbb{Z}^n) \le \min(\gamma, t/10)\} \in [0, \infty].$$
+For nonzero $\alpha \in \mathbb{R}^n$ and $\beta \in \mathbb{R}^n$, dividing by $\|\alpha\|$ gives unit $a = \alpha/\|\alpha\|$ and $b = \beta/\|\alpha\|$, putting Krishnapur and Sarkar's Equation (1) into the scale-invariant unit-direction form of their Theorem 7. Consider the parameterized relative anti-concentration inequality (A):
+$$\mathbb{P}(|a \cdot X| \le |b \cdot X|) \le C\left(\|b\|_2 + \frac{1}{D_\gamma(a)} + e^{-c\gamma^2}\right) \qquad (X \sim \mu^{\otimes n}).$$
+
+### Main Results (5 of 5)
+
+1. **`relAntiConc_iff_zeroMean_finiteSecondMoment`** — Main Theorem: $(\exists C, c > 0,\; \text{SatisfiesRelAntiConc}\; \mu\; C\; c) \iff (\mathbb{E}[X_1^2] < \infty \land \mathbb{E}[X_1] = 0)$.
+2. **`smallBall_secondMoment_bound`** — Second-moment small-ball inequality (Equation (B)): under $\mathbb{E}[X_1^2] < \infty$ and $\mathbb{E}[X_1] = 0$, $\mathbb{E}[(1 + (v \cdot X)^2)\mathbf{1}_{|a \cdot X| \le h}] \le C(h + 1/D_\gamma(a) + e^{-c\gamma^2})$.
+3. **`relAntiConc_sqrtScale_absorbs_exp`** — Absorption of $e^{-c\gamma^2}$ into $O(1/D_\gamma(a))$ at $\gamma = K\sqrt{n}$ ($K \ge 1/2$) via rounding at $t = 5\sqrt{n}$, establishing the normalized Equation (1) for every nondegenerate centered law with finite second moment.
+4. **`relAntiConc_sqrtScale_obstruction`** — Strong necessity & obstruction: if $\mu$ fails $\mathbb{E}[X_1^2] < \infty \land \mathbb{E}[X_1] = 0$, then at every scale $\gamma = K\sqrt{n}$ ($K > 0$) and for all $C, c > 0$, disjoint flat blocks violate both (A) and the normalized Equation (1).
+5. **`symmetricPowerLaw_refutes_conjecture`** — Explicit counterexample to the unrestricted normalized Conjecture (1): the probability measure with density $\frac{3}{4}|x|^{-5/2}\mathbf{1}_{|x| \ge 1}$ is nondegenerate, symmetric, integrable, and centered, yet has infinite second moment and fails `SatisfiesRelAntiConc` (combining with `relAntiConc_sqrtScale_obstruction` refutes the normalized Equation (1) at every scale $K > 0$).
+
+### Supporting Compared Declarations (2 of 2)
+
+6. **`relAntiConc_of_zeroMean_finiteSecondMoment`** — Sufficiency direction of the main theorem: every nondegenerate centered real law with finite second moment satisfies (A), removing both symmetry and sub-exponentiality from Sodin's Theorem 7 (`arXiv:1612.09045v2`).
+7. **`relAntiConc_iIndepFun_eq_pi`** — General probability-space transfer from arbitrary $(\Omega, \mathbb{P})$ with `iIndepFun X ℙ` and common law $\mu$ to `Measure.pi (fun _ => μ)`.
+
+## Prior Work and Antecedents
+
+- **Manjunath Krishnapur and Sourav Sarkar**, *A relative anti-concentration inequality*, `arXiv:1612.09045v2` [math.PR] (v1 Dec 2016; v2 May 2018; read in full text from TeX and PDF): Equation (1) (pp. 1–3) conjectures the relative anti-concentration inequality at the $\gamma \sim \sqrt{n}$ scale, and Theorem 7 (p. 5, attributed to Sasha Sodin) establishes the parameterized inequality (A) for centered symmetric sub-exponential laws. This formalization proves the exact moment characterization ($\mathbb{E}[X_1] = 0$ and $\mathbb{E}[X_1^2] < \infty$), removes symmetry and sub-exponentiality from Theorem 7, and refutes the unrestricted Conjecture (1) for heavy-tailed and non-centered laws.
+- **Mark Rudelson and Roman Vershynin**, *Non-asymptotic theory of random matrices: extreme singular values*, `arXiv:1003.2990v2` (2010; Section 4 read): Theorem 4.2 bounds the concentration function of one linear form by its essential least common denominator.
+- **Omer Friedland and Sasha Sodin**, *Bounds on the concentration function in terms of the Diophantine approximation*, C. R. Math. Acad. Sci. Paris 345 (2007), no. 9, 513-518 (`arXiv:0706.2679v4` read in full; Theorem 1.1 bounds the concentration function of one linear form, and the lattice estimate here adapts its separation argument).
+- **Ken Söze**, *Real zeroes of random polynomials, II: Descartes' rule of signs and anti-concentration on the symmetric group*, `arXiv:1601.04858` (2016; Sections 1, 3.1 and 3.2 read; Lemma 3 covers the pairs $\beta_i = 1$, $\alpha_i = i$ and $\beta_i = (-1)^i$, $\alpha_i = (-1)^i i$).
+
+## Repository Layout and Verification
+
+- `Challenge.lean` — Palomar challenge specification containing all 9 definitions and the 7 compared theorem statements (holding intentional `sorry` placeholders for Palomar Comparator).
+- `Solution.lean` — Re-exports the proved library `KrishnapurSarkarAnticoncentration`.
+- `KrishnapurSarkarAnticoncentration/Defs.lean` — Pure term-mode definitions matching `Challenge.lean` byte-for-byte.
+- `KrishnapurSarkarAnticoncentration/BasicBounds.lean` — Additive character `charE`, trigonometric lower bound `1 - cos(2πx) ≥ 8(x - round x)²`, exponential inequalities, Fejér/`sinc²` kernel, and Bochner Cauchy–Schwarz.
+- `KrishnapurSarkarAnticoncentration/FourierBound.lean` — Sharp centering derivative bound and weighted characteristic-function product bound (Equation (C)).
+- `KrishnapurSarkarAnticoncentration/LCDLayercake.lean` — Symmetrization, nondegeneracy band, Jensen's inequality, essential LCD sublevel diameter, Tonelli layer-cake bound (Equation (D)), and `smallBall_secondMoment_bound` (Equation (B)).
+- `KrishnapurSarkarAnticoncentration/Sufficiency.lean` — Dyadic shell summation, `γ = K√n` exponential absorption, and i.i.d. probability-space transfer.
+- `KrishnapurSarkarAnticoncentration/Necessity.lean` — Small-ball decay of normalized sums (Equation (E)), disjoint flat-block obstruction, main equivalence characterization, and `symmetricPowerLaw` counterexample.
+- `KrishnapurSarkarAnticoncentration/Sanity.lean` — 6 hypothesis-satisfiability witnesses (for all 6 parameterized theorems; `symmetricPowerLaw_refutes_conjecture` has 0 leading binders) and 20 affirmative and negative tests covering all 9 specification definitions.
+- `KrishnapurSarkarAnticoncentration/Verify.lean` — `#print axioms` verification for all 7 compared declarations.
+- `comparator.json` — Palomar Comparator manifest listing all 7 compared declarations (5 main results and 2 supporting declarations).
+
+Build and check locally with Lean 4.35.0:
+```bash
+lake build KrishnapurSarkarAnticoncentration Solution KrishnapurSarkarAnticoncentration.Verify KrishnapurSarkarAnticoncentration.Sanity
+```
+Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

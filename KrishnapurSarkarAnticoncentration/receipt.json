@@ -1,0 +1,1319 @@
+{
+  "status": "PASS",
+  "verify_file": "KrishnapurSarkarAnticoncentration/Verify.lean",
+  "print_axioms_statements": 7,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 35,
+      "kind": "nat_truncating_sub",
+      "declaration": "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist",
+      "snippet": "euclidNormSq (fun i => t * a i - (z i : ℝ)) ≤ γ ^ 2 ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "KrishnapurSarkarAnticoncentration.HasZeroMean",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "junk_value_api",
+      "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "api": "Real.sqrt",
+      "snippet": "ENNReal.ofReal C * (ENNReal.ofReal (Real.sqrt (euclidNormSq b)) +",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 40,
+      "kind": "junk_value_api",
+      "declaration": "KrishnapurSarkarAnticoncentration.essentialLCD",
+      "api": "sInf",
+      "snippet": "sInf { r : ℝ≥0∞ | ∃ t : ℝ, HasSmallLatticeDist a γ t ∧ r = ENNReal.ofReal t }",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "division_operator",
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+      "snippet": "(K : ℝ) (hK : 1 / 2 ≤ K) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 91,
+      "kind": "junk_value_api",
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+      "api": "Real.sqrt",
+      "snippet": "ENNReal.ofReal C * (ENNReal.ofReal (Real.sqrt (euclidNormSq b)) +",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 100,
+      "kind": "junk_value_api",
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+      "api": "Real.sqrt",
+      "snippet": "ENNReal.ofReal C * (ENNReal.ofReal (Real.sqrt (euclidNormSq b)) +",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "division_operator",
+      "declaration": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw",
+      "snippet": "if 1 ≤ |x| then ENNReal.ofReal ((3 / 4 : ℝ) * |x| ^ (-(5 / 2 : ℝ))) else 0)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 7,
+    "exact_lean_claims": 7,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 7,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "KrishnapurSarkarAnticoncentration",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "KrishnapurSarkarAnticoncentration/Sanity.lean",
+  "source_files": 9,
+  "sources_sha256": "45972a30d561f46ab03a216b73b8cf63fa435bf88f83acc8b96a9b8ee9107b0f",
+  "per_file_sha256": {
+    "KrishnapurSarkarAnticoncentration.lean": "135cabc6f8084194320028beb5fa5d754fee087a009cf78e93414b6b16a57acf",
+    "KrishnapurSarkarAnticoncentration/BasicBounds.lean": "31a5b797707835a3bfaf4bca542fac9eebcc36a506e7da1c75ff58a0b91a25b0",
+    "KrishnapurSarkarAnticoncentration/Defs.lean": "07979ad45718f3f4b23133a692e49552b3fce26aa59c8a54c48728581ef77eed",
+    "KrishnapurSarkarAnticoncentration/FourierBound.lean": "6832fd559c5026df9c52f8178b42ff485aa94106f7ba1581885c349d5d710b4c",
+    "KrishnapurSarkarAnticoncentration/LCDLayercake.lean": "7a485b1aca0eda98d6f8c6a4d662fb2e1776c3e3d1428935f0c8385c38a18f3b",
+    "KrishnapurSarkarAnticoncentration/Necessity.lean": "b8854dd3994c7645fcd4a9b0274cf3f86c3a4e5faa7d20a5e693d9972422bbe6",
+    "KrishnapurSarkarAnticoncentration/Sanity.lean": "784450d5c6ddeb73a3bcc0d02945a0df682953a5a92c5a32712a5089b9a8f0e7",
+    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "abd3a84dd46d4e0aa9f2b3acd33508b50bc663f81529d83874f746be36b81e71",
+    "KrishnapurSarkarAnticoncentration/Verify.lean": "b0197080f8434ecce9a2fea83efde6b9c71f77d15b174c60ad560626f2c5ccc5"
+  },
+  "inputs_sha256": {
+    "KrishnapurSarkarAnticoncentration/Verify.lean": "b0197080f8434ecce9a2fea83efde6b9c71f77d15b174c60ad560626f2c5ccc5",
+    "KrishnapurSarkarAnticoncentration.lean": "135cabc6f8084194320028beb5fa5d754fee087a009cf78e93414b6b16a57acf",
+    "KrishnapurSarkarAnticoncentration/BasicBounds.lean": "31a5b797707835a3bfaf4bca542fac9eebcc36a506e7da1c75ff58a0b91a25b0",
+    "KrishnapurSarkarAnticoncentration/Defs.lean": "07979ad45718f3f4b23133a692e49552b3fce26aa59c8a54c48728581ef77eed",
+    "KrishnapurSarkarAnticoncentration/FourierBound.lean": "6832fd559c5026df9c52f8178b42ff485aa94106f7ba1581885c349d5d710b4c",
+    "KrishnapurSarkarAnticoncentration/LCDLayercake.lean": "7a485b1aca0eda98d6f8c6a4d662fb2e1776c3e3d1428935f0c8385c38a18f3b",
+    "KrishnapurSarkarAnticoncentration/Necessity.lean": "b8854dd3994c7645fcd4a9b0274cf3f86c3a4e5faa7d20a5e693d9972422bbe6",
+    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "abd3a84dd46d4e0aa9f2b3acd33508b50bc663f81529d83874f746be36b81e71",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e2a29c65daaf78efac51c9bd5935cbca8aa2f62d1e3d8316fae97fee3c5a0bcf"
+  },
+  "per_file_code_signatures": {
+    "KrishnapurSarkarAnticoncentration.lean": {
+      "code_sha256": "3bccd3555824c44996798c0b3ddd0cb4f000e5ca85945d4dfada1f9ed8342037",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/BasicBounds.lean": {
+      "code_sha256": "e3a50ab7eaa52bde7dfeaba8e122f1a82821162f8964a55451901247b2fe770d",
+      "code_lines": 367,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/Defs.lean": {
+      "code_sha256": "c0304a5e39645cd2936368f478f6f9eb46d313f59c946f6db2ebdda190aa13d9",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/FourierBound.lean": {
+      "code_sha256": "4af648e7dc52dc6da575401ce046e86bc86202766746f7710690a4c5268aa7d3",
+      "code_lines": 553,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/LCDLayercake.lean": {
+      "code_sha256": "aee5c8a89a1f7492ee0174f401616efb92662b667166d8ba21be49ccdf328941",
+      "code_lines": 1216,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          403,
+          false,
+          "decl_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "mod_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/Necessity.lean": {
+      "code_sha256": "775276004c947d96cf41aace76088754315ad6052dc6e2953146336971265b6d",
+      "code_lines": 1198,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          599,
+          false,
+          "mod_doc"
+        ],
+        [
+          599,
+          false,
+          "decl_doc"
+        ],
+        [
+          949,
+          false,
+          "mod_doc"
+        ],
+        [
+          949,
+          false,
+          "decl_doc"
+        ],
+        [
+          962,
+          false,
+          "mod_doc"
+        ],
+        [
+          962,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/Sanity.lean": {
+      "code_sha256": "ac65b56ed69597617e894a374c7ad46fe9a867f24decfb8d15ee7cfe4203ab97",
+      "code_lines": 268,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": {
+      "code_sha256": "700e572fe07504c7b7605180375d378f6abefe5602042dad49de2a4409bd4f73",
+      "code_lines": 386,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KrishnapurSarkarAnticoncentration/Verify.lean": {
+      "code_sha256": "0af1dc8b469215c4bbcd20594ce9f6b6dc88a2ef3490243abaa9efed09a9d76e",
+      "code_lines": 9,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "e2a29c65daaf78efac51c9bd5935cbca8aa2f62d1e3d8316fae97fee3c5a0bcf",
+    "lakefile.toml": "d3f21f047cb382898c40883c8996ca8b1b5dec3b8e9ff773203cf762f8654dca"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_dotProd_ne",
+      "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iIndepFun_eq_pi_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasSmallLatticeDist_e1",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_ge_half",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_IsNondegenerate_dirac",
+      "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_obstruction_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_IsNondegenerate_rademacher",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasFiniteSecondMoment_volume",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_essentialLCD_e1_ne_zero",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasZeroMean_rademacher",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_nonpos",
+      "KrishnapurSarkarAnticoncentration.Sanity.smallBall_secondMoment_bound_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_absorbs_exp_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_SatisfiesRelAntiConc_zero_measure",
+      "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_of_zeroMean_finiteSecondMoment_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasZeroMean_shifted",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_dotProd_concrete",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_euclidNormSq_unit",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_le_one",
+      "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iff_zeroMean_finiteSecondMoment_nonvacuous",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_small_t",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_euclidNormSq_not_unit",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasFiniteSecondMoment_rademacher",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_SatisfiesRelAntiConc_nonpos_C",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_symmetricPowerLaw_Icc_ne_zero",
+      "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_symmetricPowerLaw_singleton_zero"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 10,
+    "negative_tests": 10,
+    "errors": []
+  },
+  "declarations_verified": 7,
+  "axioms_stdout_sha256": "07c12d254ea5f4134efdd7915cd2567e8230443ac467cadad432f8e111555cee",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "∀ (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ],   KrishnapurSarkarAnticoncentration.IsNondegenerate μ →     KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ →       KrishnapurSarkarAnticoncentration.HasZeroMean μ →         Exists fun C =>           Exists fun c =>             And (Real.instLT.lt 0 C)               (And (Real.instLT.lt 0 c)                 (∀ (n : Nat),                   instLENat.le 1 n →                     ∀ (a v : Fin n → Real),                       Eq (KrishnapurSarkarAnticoncentration.euclidNormSq a) 1 →                         Eq (KrishnapurSarkarAnticoncentration.euclidNormSq v) 1 →                           ∀ (h γ : Real),                             Real.instLT.lt 0 h →                               Real.instLT.lt 0 γ →                                 ENNReal.instLE.le                                   (MeasureTheory.lintegral                                     ((MeasureTheory.Measure.pi fun x => μ).restrict                                       (Set.ofPred fun x =>                                         Real.instLE.le (abs (KrishnapurSarkarAnticoncentration.dotProd a x)) h))                                     fun x =>                                     ENNReal.ofReal                                       (instHAdd.hAdd 1                                         (instHPow.hPow (KrishnapurSarkarAnticoncentration.dotProd v x) 2)))                                   (instHMul.hMul (ENNReal.ofReal C)                                     (instHAdd.hAdd                                       (instHAdd.hAdd (ENNReal.ofReal h)                                         (ENNReal.instInv.inv (KrishnapurSarkarAnticoncentration.essentialLCD γ a)))                                       (ENNReal.ofReal                                         (Real.exp (instHMul.hMul (Real.instNeg.neg c) (instHPow.hPow γ 2))))))))",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "∀ (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ],   KrishnapurSarkarAnticoncentration.IsNondegenerate μ →     KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ →       KrishnapurSarkarAnticoncentration.HasZeroMean μ →         Exists fun C => Exists fun c => KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc μ C c",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "∀ (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ],   KrishnapurSarkarAnticoncentration.IsNondegenerate μ →     KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ →       KrishnapurSarkarAnticoncentration.HasZeroMean μ →         ∀ (K : Real),           Real.instLE.le (1 / 2) K →             Exists fun C =>               And (Real.instLT.lt 0 C)                 (∀ (n : Nat),                   instLENat.le 1 n →                     ∀ (a b : Fin n → Real),                       Eq (KrishnapurSarkarAnticoncentration.euclidNormSq a) 1 →                         ENNReal.instLE.le                           (MeasureTheory.Measure.instFunLike.coe (MeasureTheory.Measure.pi fun x => μ)                             (Set.ofPred fun x =>                               Real.instLE.le (abs (KrishnapurSarkarAnticoncentration.dotProd a x))                                 (abs (KrishnapurSarkarAnticoncentration.dotProd b x))))                           (instHMul.hMul (ENNReal.ofReal C)                             (instHAdd.hAdd (ENNReal.ofReal (KrishnapurSarkarAnticoncentration.euclidNormSq b).sqrt)                               (ENNReal.instInv.inv                                 (KrishnapurSarkarAnticoncentration.essentialLCD (instHMul.hMul K n.cast.sqrt) a)))))",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "∀ (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ],   KrishnapurSarkarAnticoncentration.IsNondegenerate μ →     Not         (And (KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ)           (KrishnapurSarkarAnticoncentration.HasZeroMean μ)) →       ∀ (K C c : Real),         Real.instLT.lt 0 K →           Real.instLT.lt 0 C →             Real.instLT.lt 0 c →               Exists fun n =>                 Exists fun x =>                   Exists fun a =>                     Exists fun b =>                       Exists fun x =>                         ENNReal.instPartialOrder.lt                           (instHMul.hMul (ENNReal.ofReal C)                             (instHAdd.hAdd                               (instHAdd.hAdd (ENNReal.ofReal (KrishnapurSarkarAnticoncentration.euclidNormSq b).sqrt)                                 (ENNReal.instInv.inv                                   (KrishnapurSarkarAnticoncentration.essentialLCD (instHMul.hMul K n.cast.sqrt) a)))                               (ENNReal.ofReal                                 (Real.exp                                   (instHMul.hMul (Real.instNeg.neg c)                                     (instHPow.hPow (instHMul.hMul K n.cast.sqrt) 2))))))                           (MeasureTheory.Measure.instFunLike.coe (MeasureTheory.Measure.pi fun x => μ)                             (Set.ofPred fun x =>                               Real.instLE.le (abs (KrishnapurSarkarAnticoncentration.dotProd a x))                                 (abs (KrishnapurSarkarAnticoncentration.dotProd b x))))",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "∀ (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ],   KrishnapurSarkarAnticoncentration.IsNondegenerate μ →     Iff (Exists fun C => Exists fun c => KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc μ C c)       (And (KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ)         (KrishnapurSarkarAnticoncentration.HasZeroMean μ))",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "And (MeasureTheory.IsProbabilityMeasure KrishnapurSarkarAnticoncentration.symmetricPowerLaw)   (And (KrishnapurSarkarAnticoncentration.IsNondegenerate KrishnapurSarkarAnticoncentration.symmetricPowerLaw)     (And       (Eq (MeasureTheory.Measure.map Real.instNeg.neg KrishnapurSarkarAnticoncentration.symmetricPowerLaw)         KrishnapurSarkarAnticoncentration.symmetricPowerLaw)       (And (KrishnapurSarkarAnticoncentration.HasZeroMean KrishnapurSarkarAnticoncentration.symmetricPowerLaw)         (And           (Not             (KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment               KrishnapurSarkarAnticoncentration.symmetricPowerLaw))           (Not             (Exists fun C =>               Exists fun c =>                 KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc                   KrishnapurSarkarAnticoncentration.symmetricPowerLaw C c))))))",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "∀ {Ω : Type} [inst : MeasurableSpace Ω] (ℙ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure ℙ]   (μ : MeasureTheory.Measure Real) [MeasureTheory.IsProbabilityMeasure μ] {n : Nat} (X : Fin n → Ω → Real),   (∀ (i : Fin n), AEMeasurable (X i) ℙ) →     ProbabilityTheory.iIndepFun X ℙ →       (∀ (i : Fin n), Eq (MeasureTheory.Measure.map (X i) ℙ) μ) →         ∀ (a b : Fin n → Real),           Eq             (MeasureTheory.Measure.instFunLike.coe ℙ               (Set.ofPred fun ω =>                 Real.instLE.le (abs (Finset.univ.sum fun i => instHMul.hMul (a i) (X i ω)))                   (abs (Finset.univ.sum fun i => instHMul.hMul (b i) (X i ω)))))             (MeasureTheory.Measure.instFunLike.coe (MeasureTheory.Measure.pi fun x => μ)               (Set.ofPred fun x =>                 Real.instLE.le (abs (KrishnapurSarkarAnticoncentration.dotProd a x))                   (abs (KrishnapurSarkarAnticoncentration.dotProd b x))))"
+    },
+    "verify_axiom_queries_count": 7,
+    "trusted_definition_surface": [
+      "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist._proof_1 (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.HasZeroMean (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.IsNondegenerate (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.dotProd (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.essentialLCD (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.euclidNormSq (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw._proof_1 (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw._proof_2 (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw._proof_3 (KrishnapurSarkarAnticoncentration.Defs)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw._proof_4 (KrishnapurSarkarAnticoncentration.Defs)"
+    ],
+    "custom_definition_count": 14,
+    "spec_comparator_checked": 16,
+    "spec_comparator_theorems_checked": 7,
+    "spec_comparator_definitions_checked": 9,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "∀ (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ], KrishnapurSarkarAnticoncentration.IsNondegenerate μ → KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ → KrishnapurSarkarAnticoncentration.HasZeroMean μ → ∃ (C : ℝ) (c : ℝ), 0 < C ∧ 0 < c ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (a v : Fin n → ℝ), KrishnapurSarkarAnticoncentration.euclidNormSq a = 1 → KrishnapurSarkarAnticoncentration.euclidNormSq v = 1 → ∀ (h γ : ℝ), 0 < h → 0 < γ → (∫⁻ (x : Fin n → ℝ) in {x : Fin n → ℝ | |KrishnapurSarkarAnticoncentration.dotProd a x| ≤ h}, ENNReal.ofReal (1 + KrishnapurSarkarAnticoncentration.dotProd v x ^ 2) ∂MeasureTheory.Measure.pi fun (x : Fin n) => μ) ≤ ENNReal.ofReal C * (ENNReal.ofReal h + (KrishnapurSarkarAnticoncentration.essentialLCD γ a)⁻¹ + ENNReal.ofReal (Real.exp (-c * γ ^ 2)))",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "∀ (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ], KrishnapurSarkarAnticoncentration.IsNondegenerate μ → KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ → KrishnapurSarkarAnticoncentration.HasZeroMean μ → ∃ (C : ℝ) (c : ℝ), KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc μ C c",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "∀ (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ], KrishnapurSarkarAnticoncentration.IsNondegenerate μ → KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ → KrishnapurSarkarAnticoncentration.HasZeroMean μ → ∀ (K : ℝ), 1 / 2 ≤ K → ∃ (C : ℝ), 0 < C ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (a b : Fin n → ℝ), KrishnapurSarkarAnticoncentration.euclidNormSq a = 1 → (MeasureTheory.Measure.pi fun (x : Fin n) => μ) {x : Fin n → ℝ | |KrishnapurSarkarAnticoncentration.dotProd a x| ≤ |KrishnapurSarkarAnticoncentration.dotProd b x|} ≤ ENNReal.ofReal C * (ENNReal.ofReal √(KrishnapurSarkarAnticoncentration.euclidNormSq b) + (KrishnapurSarkarAnticoncentration.essentialLCD (K * √↑n) a)⁻¹)",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "∀ (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ], KrishnapurSarkarAnticoncentration.IsNondegenerate μ → ¬(KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ ∧ KrishnapurSarkarAnticoncentration.HasZeroMean μ) → ∀ (K C c : ℝ), 0 < K → 0 < C → 0 < c → ∃ (n : ℕ) (_ : 1 ≤ n) (a : Fin n → ℝ) (b : Fin n → ℝ) (_ : KrishnapurSarkarAnticoncentration.euclidNormSq a = 1), ENNReal.ofReal C * (ENNReal.ofReal √(KrishnapurSarkarAnticoncentration.euclidNormSq b) + (KrishnapurSarkarAnticoncentration.essentialLCD (K * √↑n) a)⁻¹ + ENNReal.ofReal (Real.exp (-c * (K * √↑n) ^ 2))) < (MeasureTheory.Measure.pi fun (x : Fin n) => μ) {x : Fin n → ℝ | |KrishnapurSarkarAnticoncentration.dotProd a x| ≤ |KrishnapurSarkarAnticoncentration.dotProd b x|}",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "∀ (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ], KrishnapurSarkarAnticoncentration.IsNondegenerate μ → ((∃ (C : ℝ) (c : ℝ), KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc μ C c) ↔ KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ ∧ KrishnapurSarkarAnticoncentration.HasZeroMean μ)",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "MeasureTheory.IsProbabilityMeasure KrishnapurSarkarAnticoncentration.symmetricPowerLaw ∧ KrishnapurSarkarAnticoncentration.IsNondegenerate KrishnapurSarkarAnticoncentration.symmetricPowerLaw ∧ MeasureTheory.Measure.map Neg.neg KrishnapurSarkarAnticoncentration.symmetricPowerLaw = KrishnapurSarkarAnticoncentration.symmetricPowerLaw ∧ KrishnapurSarkarAnticoncentration.HasZeroMean KrishnapurSarkarAnticoncentration.symmetricPowerLaw ∧ ¬KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment KrishnapurSarkarAnticoncentration.symmetricPowerLaw ∧ ¬∃ (C : ℝ) (c : ℝ), KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc KrishnapurSarkarAnticoncentration.symmetricPowerLaw C c",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "∀ {Ω : Type} [inst : MeasurableSpace Ω] (ℙ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure ℙ] (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] {n : ℕ} (X : Fin n → Ω → ℝ), (∀ (i : Fin n), AEMeasurable (X i) ℙ) → ProbabilityTheory.iIndepFun X ℙ → (∀ (i : Fin n), MeasureTheory.Measure.map (X i) ℙ = μ) → ∀ (a b : Fin n → ℝ), ℙ {ω : Ω | |∑ i : Fin n, a i * X i ω| ≤ |∑ i : Fin n, b i * X i ω|} = (MeasureTheory.Measure.pi fun (x : Fin n) => μ) {x : Fin n → ℝ | |KrishnapurSarkarAnticoncentration.dotProd a x| ≤ |KrishnapurSarkarAnticoncentration.dotProd b x|}"
+    },
+    "statement_sha256": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "3bacbd34d4bfbcd06fcc53a683fe98d760441cada96cddc7f928edb58e0bf9b7",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "abc4d66710593dc592763ffb6c609b8055da95bef47cf4937fe532162a7e2ec6",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "e925519c49b036d1939ed9e10613d9e6a91b0af4532bbe897c3afbcabab6b5e2",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "97a9d309890d00aa3cfdd33ec550fa4ccab621555156898ed5624ff892c81bc0",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "cb500f1600fc0e3bbc5d02ffbad43c4433c58c94a5958246678440d175379f6b",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "8f5b21bae9a000bd34bea71274320b695ecb18e542d7e0848d34f4b6f0ef9204",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "404abd5b25d3caf39f085d8e9ab6fc22f9c1b094e06964371f13032a621f09b5"
+    },
+    "binders": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": 5,
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": 5,
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": 7,
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": 10,
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": 3,
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": 0,
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": 13
+    },
+    "witness_coverage": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "required",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "required",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "required",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "required",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "required",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "inapplicable",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "required"
+    },
+    "nonvacuity": {
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ) (K : ℝ) (_ : 1 / 2 ≤ K), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : ¬(KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ ∧ KrishnapurSarkarAnticoncentration.HasZeroMean μ)) (K : ℝ) (C : ℝ) (c : ℝ) (_ : 0 < K) (_ : 0 < C) (_ : 0 < c), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ), True",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "∃ (Ω : Type) (inst : MeasurableSpace Ω) (ℙ : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure ℙ) (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (n : ℕ) (X : Fin n → Ω → ℝ) (_ : ∀ (i : Fin n), AEMeasurable (X i) ℙ) (_ : ProbabilityTheory.iIndepFun X ℙ) (_ : ∀ (i : Fin n), MeasureTheory.Measure.map (X i) ℙ = μ) (a : Fin n → ℝ) (b : Fin n → ℝ), True"
+    },
+    "witnesses": {
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iIndepFun_eq_pi_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iff_zeroMean_finiteSecondMoment_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_of_zeroMean_finiteSecondMoment_nonvacuous",
+        "KrishnapurSarkarAnticoncentration.Sanity.smallBall_secondMoment_bound_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_absorbs_exp_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_obstruction_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": [
+        "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_of_zeroMean_finiteSecondMoment_nonvacuous",
+        "KrishnapurSarkarAnticoncentration.Sanity.smallBall_secondMoment_bound_nonvacuous"
+      ],
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": []
+    },
+    "surface": [
+      "KrishnapurSarkarAnticoncentration.essentialLCD",
+      "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist",
+      "KrishnapurSarkarAnticoncentration.euclidNormSq",
+      "KrishnapurSarkarAnticoncentration.dotProd",
+      "KrishnapurSarkarAnticoncentration.HasZeroMean",
+      "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+      "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+      "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw"
+    ],
+    "domain_model_surface": [
+      "KrishnapurSarkarAnticoncentration.essentialLCD",
+      "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist",
+      "KrishnapurSarkarAnticoncentration.euclidNormSq",
+      "KrishnapurSarkarAnticoncentration.dotProd",
+      "KrishnapurSarkarAnticoncentration.HasZeroMean",
+      "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+      "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+      "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "KrishnapurSarkarAnticoncentration.HasZeroMean",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "KrishnapurSarkarAnticoncentration.essentialLCD",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.dotProd"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_dotProd_ne",
+        "statement": "KrishnapurSarkarAnticoncentration.dotProd ![1, 2] ![3, 4] ≠ 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iIndepFun_eq_pi_nonvacuous",
+        "statement": "∃ (Ω : Type) (x : MeasurableSpace Ω) (ℙ : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure ℙ) (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (n : ℕ) (X : Fin n → Ω → ℝ) (_ : ∀ (i : Fin n), AEMeasurable (X i) ℙ) (_ : ProbabilityTheory.iIndepFun X ℙ) (_ : ∀ (i : Fin n), MeasureTheory.Measure.map (X i) ℙ = μ) (a : Fin n → ℝ) (b : Fin n → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasSmallLatticeDist_e1",
+        "statement": "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist ![1] 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.essentialLCD"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_ge_half",
+        "statement": "ENNReal.ofReal (1 / 2) ≤ KrishnapurSarkarAnticoncentration.essentialLCD 1 ![1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_IsNondegenerate_dirac",
+        "statement": "¬KrishnapurSarkarAnticoncentration.IsNondegenerate (MeasureTheory.Measure.dirac 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+          "KrishnapurSarkarAnticoncentration.HasZeroMean"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_obstruction_nonvacuous",
+        "statement": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : ¬(KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ ∧ KrishnapurSarkarAnticoncentration.HasZeroMean μ)) (K : ℝ) (C : ℝ) (c : ℝ) (_ : 0 < K) (_ : 0 < C) (_ : 0 < c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+          "KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_IsNondegenerate_rademacher",
+        "statement": "KrishnapurSarkarAnticoncentration.IsNondegenerate KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasFiniteSecondMoment_volume",
+        "statement": "¬KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment MeasureTheory.volume"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.essentialLCD"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_essentialLCD_e1_ne_zero",
+        "statement": "KrishnapurSarkarAnticoncentration.essentialLCD 1 ![1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasZeroMean",
+          "KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasZeroMean_rademacher",
+        "statement": "KrishnapurSarkarAnticoncentration.HasZeroMean KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_nonpos",
+        "statement": "¬KrishnapurSarkarAnticoncentration.HasSmallLatticeDist ![1] 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+          "KrishnapurSarkarAnticoncentration.HasZeroMean"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.smallBall_secondMoment_bound_nonvacuous",
+        "statement": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+          "KrishnapurSarkarAnticoncentration.HasZeroMean"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_absorbs_exp_nonvacuous",
+        "statement": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ) (K : ℝ) (_ : 1 / 2 ≤ K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_SatisfiesRelAntiConc_zero_measure",
+        "statement": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc 0 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+          "KrishnapurSarkarAnticoncentration.HasZeroMean"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_of_zeroMean_finiteSecondMoment_nonvacuous",
+        "statement": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasZeroMean",
+          "KrishnapurSarkarAnticoncentration.Sanity.shiftedRademacher"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasZeroMean_shifted",
+        "statement": "¬KrishnapurSarkarAnticoncentration.HasZeroMean KrishnapurSarkarAnticoncentration.Sanity.shiftedRademacher"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.dotProd"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_dotProd_concrete",
+        "statement": "KrishnapurSarkarAnticoncentration.dotProd ![3, 4] ![1, -2] = -5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.euclidNormSq"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_euclidNormSq_unit",
+        "statement": "KrishnapurSarkarAnticoncentration.euclidNormSq ![3 / 5, 4 / 5] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.essentialLCD"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_le_one",
+        "statement": "KrishnapurSarkarAnticoncentration.essentialLCD 1 ![1] ≤ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.IsNondegenerate"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iff_zeroMean_finiteSecondMoment_nonvacuous",
+        "statement": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_small_t",
+        "statement": "¬KrishnapurSarkarAnticoncentration.HasSmallLatticeDist ![1] 1 (1 / 4)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.euclidNormSq"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_euclidNormSq_not_unit",
+        "statement": "KrishnapurSarkarAnticoncentration.euclidNormSq ![1, 1] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+          "KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasFiniteSecondMoment_rademacher",
+        "statement": "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+          "KrishnapurSarkarAnticoncentration.Sanity.rademacher"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_SatisfiesRelAntiConc_nonpos_C",
+        "statement": "¬KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc KrishnapurSarkarAnticoncentration.Sanity.rademacher 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.symmetricPowerLaw"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_symmetricPowerLaw_Icc_ne_zero",
+        "statement": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw (Set.Icc 1 2) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KrishnapurSarkarAnticoncentration.symmetricPowerLaw"
+        ],
+        "name": "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_symmetricPowerLaw_singleton_zero",
+        "statement": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw {0} = 0"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasFiniteSecondMoment_rademacher",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasSmallLatticeDist_e1",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_HasZeroMean_rademacher",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_IsNondegenerate_rademacher",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_SatisfiesRelAntiConc_zero_measure",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_dotProd_concrete",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_ge_half",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_essentialLCD_e1_le_one",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_euclidNormSq_unit",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_pos_symmetricPowerLaw_singleton_zero"
+      ],
+      "negative": [
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasFiniteSecondMoment_volume",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_nonpos",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasSmallLatticeDist_small_t",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_HasZeroMean_shifted",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_IsNondegenerate_dirac",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_SatisfiesRelAntiConc_nonpos_C",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_dotProd_ne",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_essentialLCD_e1_ne_zero",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_euclidNormSq_not_unit",
+        "KrishnapurSarkarAnticoncentration.Sanity.sanity_neg_symmetricPowerLaw_Icc_ne_zero"
+      ]
+    }
+  }
+}

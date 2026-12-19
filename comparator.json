@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+    "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment",
+    "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+    "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+    "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment",
+    "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture",
+    "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

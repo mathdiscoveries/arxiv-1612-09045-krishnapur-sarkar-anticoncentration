@@ -1,0 +1,21 @@
+'KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

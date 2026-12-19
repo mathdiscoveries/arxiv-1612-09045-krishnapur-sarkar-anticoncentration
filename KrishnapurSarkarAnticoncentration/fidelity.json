@@ -1,0 +1,238 @@
+{
+  "schema_version": 2,
+  "target": "KrishnapurSarkarAnticoncentration",
+  "spec_module": "Challenge",
+  "spec_sha256": "9b84675ccb1f5a537a765ec170154e70ea0a24803f74d8aefb72783725fdf787",
+  "sources_sha256": "45972a30d561f46ab03a216b73b8cf63fa435bf88f83acc8b96a9b8ee9107b0f",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 7,
+    "specification_definitions": 9,
+    "compared_theorems": 7,
+    "supporting": 0,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, covering all 7 compared theorems."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "Second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2)).",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+      "lean_statement_sha256": "3bacbd34d4bfbcd06fcc53a683fe98d760441cada96cddc7f928edb58e0bf9b7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.smallBall_secondMoment_bound_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Every nondegenerate probability measure $\\mu$ on $\\mathbb{R}$ with $\\mathbb{E}[X^2] < \\infty$ and $\\mathbb{E}[X] = 0$ satisfies `SatisfiesRelAntiConc μ C c` for some law-dependent constants $C, c > 0$ (removing both symmetry and sub-exponentiality from Theorem 7 of `arXiv:1612.09045v2`).",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment",
+      "lean_statement_sha256": "abc4d66710593dc592763ffb6c609b8055da95bef47cf4937fe532162a7e2ec6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_of_zeroMean_finiteSecondMoment_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Absorption of exp(-c gamma^2) at gamma = K sqrt(n) for every K >= 1/2 via rounding at t = 5 sqrt(n), establishing normalized Equation (1) (with unit-direction LCD) for every nondegenerate centered law with finite second moment.",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+      "lean_statement_sha256": "e925519c49b036d1939ed9e10613d9e6a91b0af4532bbe897c3afbcabab6b5e2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_absorbs_exp_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then disjoint flat blocks violate both (A) and normalized Equation (1).",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+      "lean_statement_sha256": "97a9d309890d00aa3cfdd33ec550fa4ccab621555156898ed5624ff892c81bc0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_sqrtScale_obstruction_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "Main Theorem: a nondegenerate real probability law satisfies parameterized relative anti-concentration with law-dependent constants C, c > 0 if and only if E[X^2] < infinity and E[X] = 0.",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment",
+      "lean_statement_sha256": "cb500f1600fc0e3bbc5d02ffbad43c4433c58c94a5958246678440d175379f6b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iff_zeroMean_finiteSecondMoment_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "Explicit counterexample to the unrestricted normalized Conjecture (1): the centered symmetric integrable probability measure with density (3/4)|x|^{-5/2} on |x| >= 1 has infinite second moment and fails SatisfiesRelAntiConc (combining with relAntiConc_sqrtScale_obstruction refutes normalized Equation (1) at every scale K > 0).",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture",
+      "lean_statement_sha256": "8f5b21bae9a000bd34bea71274320b695ecb18e542d7e0848d34f4b6f0ef9204",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For any probability space $(\\Omega, \\mathbb{P})$, probability measure $\\mu$ on $\\mathbb{R}$, and $\\mathbb{P}$-a.e. measurable i.i.d. real random variables $X_1, \\dots, X_n : \\Omega \\to \\mathbb{R}$ (`iIndepFun X ℙ`, common law `ℙ.map (X i) = μ`), the probability $\\mathbb{P}(|\\sum_i a_i X_i| \\le |\\sum_i b_i X_i|)$ equals the canonical product-measure probability under `Measure.pi (fun _ => μ)` for all $a, b \\in \\mathbb{R}^n$.",
+      "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi",
+      "lean_statement_sha256": "404abd5b25d3caf39f085d8e9ab6fc22f9c1b094e06964371f13032a621f09b5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KrishnapurSarkarAnticoncentration.Sanity.relAntiConc_iIndepFun_eq_pi_nonvacuous"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.dotProd",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Fin n reindexes the n coordinates by 0 through n−1. Summing the real coordinate products once each gives the Euclidean inner product, with empty sum zero."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.euclidNormSq",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The sum of real squares is nonnegative and equals the squared Euclidean length. Equality to one is equivalent to unit length. Its square root also handles b = 0."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "For positive t and γ the two weak squared bounds on one integer vector mean error at most min(γ,t/10). Coordinatewise nearest integers attain the distance. At γ = 0 exact coincidence is required. Negative γ would act as |γ| and lies outside the stated positive-scale domain."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.essentialLCD",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Exactly the admissible positive real scales are embedded in [0,∞]. The infimum requires no attainment and the empty infimum is infinity. The positive γ convention of the lattice predicate applies throughout the claims. For unit a the lattice error bound forces D ≥ 10/11."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.IsNondegenerate",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Each singleton must have mass strictly below one. For a probability this excludes exactly Dirac laws while allowing atoms. The probability condition is supplied separately in the statements."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "The square is Borel measurable and nonnegative. Its absolute integral is its second moment, so Integrable is precisely finiteness of that moment."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.HasZeroMean",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Integrability of the identity ensures a finite absolute first moment. The second conjunct imposes zero on its actual signed expectation."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "C,c are positive and fixed across all positive dimensions, unit a, arbitrary b and positive γ. The product law uses one common sample in both forms and counts ties. The three terms are the Euclidean norm, inverse LCD and exp(−cγ²), all multiplied by C. The surrounding claims supply probability."
+    },
+    {
+      "decl": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, 43",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "notes": "Lebesgue density is (3/4)|x|^(−5/2) on both closed tails and zero inside. Each tail integrates to (3/4)(2/3) = 1/2. Evenness gives symmetry. Weighting by |x| and x² gives exponents −3/2 and −1/2, respectively, hence finite first absolute moment and infinite second moment."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.HasSmallLatticeDist",
+      "kind": "nat_truncating_sub",
+      "justification": "Both t and a i are real, and z i is cast from ℤ to ℝ before subtraction. The signed real residual is squared. No natural subtraction occurs."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.HasZeroMean",
+      "kind": "junk_value_api",
+      "justification": "The first conjunct explicitly requires Integrable (fun x : ℝ => x) μ. A nonintegrable identity fails it even when the totalized real integral returns zero."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "kind": "division_operator",
+      "justification": "Inv.inv acts in ℝ≥0∞. Unit a excludes z = 0 since t > t/10. Thus 1 ≤ ‖z‖ ≤ 11t/10 for each candidate, giving D ≥ 10/11. The inverse is the ordinary reciprocal for finite D and zero at ⊤."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+      "kind": "junk_value_api",
+      "justification": "The radicand is a finite sum of real squares. It is nonnegative for arbitrary b, and Real.sqrt returns the Euclidean norm, including zero."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.essentialLCD",
+      "kind": "junk_value_api",
+      "justification": "The complete lattice ℝ≥0∞ gives sInf ∅ = ⊤ and ⊤⁻¹ = 0. Positive t embeds unchanged. A zero infimum would invert to ⊤, but for unit a the lattice bound requires t ≥ 10/11 for every candidate."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+      "kind": "division_operator",
+      "justification": "The cutoff uses real division by 2 ≠ 0. For unit a the lattice witness must be nonzero, forcing 1 ≤ 11t/10. At K ≥ 1/2 rounding at t = 5√n gives error at most √n/2 ≤ K√n and t/10 = √n/2. Hence the ENNReal inverse has finite positive input."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+      "kind": "junk_value_api",
+      "justification": "The b radicand is a sum of squares. The second radicand is the real cast of n ≥ 1. Both roots have their usual values, and K ≥ 1/2 makes the scale positive."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+      "kind": "division_operator",
+      "justification": "The ENNReal inverse uses unit a, so 1 ≤ ‖z‖ ≤ 11t/10 for every candidate and D ≥ 10/11. At ⊤ the inverse is zero. Even a hypothetical zero D would make the positive-C left side infinite and could never yield a strict violation against a probability."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+      "kind": "junk_value_api",
+      "justification": "Q(b) is nonnegative as a sum of squares, and (n : ℝ) ≥ 1 by the existential dimension constraint. Thus the real roots give ‖b‖ and positive √n. Both occurrences of K√n agree for K > 0."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+      "kind": "division_operator",
+      "justification": "Inv.inv is in ℝ≥0∞. For unit a and t > 0 the error bound excludes z = 0 and gives 1 ≤ ‖z‖ ≤ 11t/10. The infimum cannot be zero. Finite D inverts ordinarily and ⊤ inverts to zero."
+    },
+    {
+      "declaration": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw",
+      "kind": "division_operator",
+      "justification": "The coefficient 3/4 and exponent −(5/2) use real division by nonzero 4 and 2. The power branch has |x| ≥ 1, hence positive base, including at ±1. The other branch is zero."
+    }
+  ]
+}

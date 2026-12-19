@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 5 of 5 main results and 2 supporting declarations (7 of 7 compared declarations unconditionally; zero sorry in the proved solution and library, zero native_decide, standard axioms only). Resolving the input-law characterization for Krishnapur and Sarkar's normalized relative anti-concentration inequality (arXiv:1612.09045v2, Equation (1) with unit-direction LCD and Theorem 7), we prove that for i.i.d. real random variables with a fixed nondegenerate law, law-dependent constants C, c > 0 satisfy P(|a·X| <= |b·X|) <= C(||b|| + 1/D_gamma(a) + exp(-c gamma^2)) for all n >= 1, unit a, vector b, and gamma > 0 if and only if E[X_1] = 0 and E[X_1^2] < infinity. Sufficiency removes symmetry and sub-exponentiality from Theorem 7 and absorbs exp(-c gamma^2) into O(1/D_gamma(a)) at gamma = K sqrt(n) for K >= 1/2. Necessity refutes the unrestricted normalized conjecture at every K > 0 whenever E[X_1^2] = infinity or E[X_1] != 0, including the centered symmetric density (3/4)|x|^{-5/2} on |x| >= 1. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR"]
+  msc2020: ["60G50", "60E15"]
+
+sources:
+  - title: "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 5 main results and 2 supporting declarations (7 of 7 compared declarations, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "A relative anti-concentration inequality"
+    authors:
+      - "Manjunath Krishnapur"
+      - "Sourav Sarkar"
+    id: "arxiv:1612.09045"
+    type: paper
+    location: "https://arxiv.org/abs/1612.09045"
+    relationship: adapts
+    note: "Open-access preprint arXiv:1612.09045v2 [math.PR] (2018-05-22), read in full text (TeX and PDF); Equation (1) (pp. 1-3) poses the relative anti-concentration conjecture (normalized to unit-direction LCD as in Theorem 7) and Theorem 7 (p. 5, attributed to Sodin) establishes the parameterized bound for centered symmetric sub-exponential laws, characterized completely here."
+  - title: "Non-asymptotic theory of random matrices: extreme singular values"
+    authors:
+      - "Mark Rudelson"
+      - "Roman Vershynin"
+    id: "arxiv:1003.2990"
+    type: paper
+    location: "https://arxiv.org/abs/1003.2990"
+    relationship: background
+    note: "Section 4 of arXiv:1003.2990v2 read; Theorem 4.2 bounds the concentration function of one linear form by its essential least common denominator."
+  - title: "Bounds on the concentration function in terms of the Diophantine approximation"
+    authors:
+      - "Omer Friedland"
+      - "Sasha Sodin"
+    id: "doi:10.1016/j.crma.2007.10.006"
+    type: paper
+    location: "https://doi.org/10.1016/j.crma.2007.10.006"
+    relationship: adapts
+    note: "arXiv:0706.2679v4 read in full; Theorem 1.1 bounds the concentration function of one linear form, and the lattice estimate here adapts its separation argument."
+  - title: "Real zeroes of random polynomials, II: Descartes' rule of signs and anti-concentration on the symmetric group"
+    authors:
+      - "Ken Söze"
+    id: "arxiv:1601.04858"
+    type: paper
+    location: "https://arxiv.org/abs/1601.04858"
+    relationship: background
+    note: "Sections 1, 3.1 and 3.2 of arXiv:1601.04858v1 read; Lemma 3 is the case beta_i = 1, alpha_i = i."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving 5 of 5 main results and 2 supporting declarations (7 of 7 compared declarations in comparator.json) unconditionally (zero external Lean barriers; KrishnapurSarkarAnticoncentration/Verify.lean checks axioms on all 7 compared declarations in KrishnapurSarkarAnticoncentration; KrishnapurSarkarAnticoncentration/Sanity.lean provides 6 hypothesis-satisfiability witnesses for all 6 parameterized declarations and 20 affirmative and negative tests covering all 9 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 7 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and KrishnapurSarkarAnticoncentration/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in KrishnapurSarkarAnticoncentration/fidelity.json, while the Lean 4.35.0 kernel (via lake build and KrishnapurSarkarAnticoncentration/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 5 main results and 2 supporting declarations (7 of 7 compared declarations) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 7 compared formal theorem statements, all 9 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (6 hypothesis-satisfiability witnesses for the 6 parameterized theorems plus 20 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in KrishnapurSarkarAnticoncentration/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and KrishnapurSarkarAnticoncentration/Verify.lean covering all 7 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "KrishnapurSarkarAnticoncentration"
+  theorems:
+    - name: "smallBall_secondMoment_bound"
+      informal: "Second-moment small-ball inequality (Equation (B)): for any nondegenerate centered real probability law with finite second moment there are constants C, c > 0, depending only on the law, such that for all n >= 1, all unit vectors a and v, and all h > 0 and gamma > 0, E[(1 + (v·X)^2) 1_{|a·X| <= h}] <= C(h + 1/D_gamma(a) + exp(-c gamma^2))."
+    - name: "relAntiConc_of_zeroMean_finiteSecondMoment"
+      informal: "Supporting sufficiency declaration generalizing Sodin's Theorem 7 (arXiv:1612.09045v2): every nondegenerate zero-mean law with finite second moment satisfies the parameterized relative anti-concentration inequality (A) without symmetry or sub-exponentiality."
+    - name: "relAntiConc_sqrtScale_absorbs_exp"
+      informal: "Absorption of exp(-c gamma^2) at gamma = K sqrt(n) for every K >= 1/2 via rounding at t = 5 sqrt(n), establishing normalized Equation (1) (with unit-direction LCD) for every nondegenerate centered law with finite second moment."
+    - name: "relAntiConc_sqrtScale_obstruction"
+      informal: "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then disjoint flat blocks violate both (A) and normalized Equation (1)."
+    - name: "relAntiConc_iff_zeroMean_finiteSecondMoment"
+      informal: "Main Theorem: a nondegenerate real probability law satisfies parameterized relative anti-concentration with law-dependent constants C, c > 0 if and only if E[X^2] < infinity and E[X] = 0."
+    - name: "symmetricPowerLaw_refutes_conjecture"
+      informal: "Explicit counterexample to the unrestricted normalized Conjecture (1): the centered symmetric integrable probability measure with density (3/4)|x|^{-5/2} on |x| >= 1 has infinite second moment and fails SatisfiesRelAntiConc (combining with relAntiConc_sqrtScale_obstruction refutes normalized Equation (1) at every scale K > 0)."
+    - name: "relAntiConc_iIndepFun_eq_pi"
+      informal: "Supporting probability-space transfer: for any (Omega, P) and i.i.d. real random variables X_1, ..., X_n with common law mu, P(|sum a_i X_i| <= |sum b_i X_i|) equals the canonical Measure.pi probability."

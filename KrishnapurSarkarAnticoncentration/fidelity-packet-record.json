@@ -1,0 +1,115 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "9b84675ccb1f5a537a765ec170154e70ea0a24803f74d8aefb72783725fdf787",
+    "lake-manifest.json": "e2a29c65daaf78efac51c9bd5935cbca8aa2f62d1e3d8316fae97fee3c5a0bcf",
+    "lakefile.toml": "d3f21f047cb382898c40883c8996ca8b1b5dec3b8e9ff773203cf762f8654dca",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "1227e9825966d69d730eb244abf6345b9211d40e1b5a2fed8ad43348fdb5485b",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.HasZeroMean",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.SatisfiesRelAntiConc",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.essentialLCD",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KrishnapurSarkarAnticoncentration.symmetricPowerLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "∃ (Ω : Type) (inst : MeasurableSpace Ω) (ℙ : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure ℙ) (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (n : ℕ) (X : Fin n → Ω → ℝ) (_ : ∀ (i : Fin n), AEMeasurable (X i) ℙ) (_ : ProbabilityTheory.iIndepFun X ℙ) (_ : ∀ (i : Fin n), MeasureTheory.Measure.map (X i) ℙ = μ) (a : Fin n → ℝ) (b : Fin n → ℝ), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ) (K : ℝ) (_ : 1 / 2 ≤ K), True",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : ¬(KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ ∧ KrishnapurSarkarAnticoncentration.HasZeroMean μ)) (K : ℝ) (C : ℝ) (c : ℝ) (_ : 0 < K) (_ : 0 < C) (_ : 0 < c), True",
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "∃ (μ : MeasureTheory.Measure ℝ) (_ : MeasureTheory.IsProbabilityMeasure μ) (_ : KrishnapurSarkarAnticoncentration.IsNondegenerate μ) (_ : KrishnapurSarkarAnticoncentration.HasFiniteSecondMoment μ) (_ : KrishnapurSarkarAnticoncentration.HasZeroMean μ), True",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iIndepFun_eq_pi": "404abd5b25d3caf39f085d8e9ab6fc22f9c1b094e06964371f13032a621f09b5",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_iff_zeroMean_finiteSecondMoment": "cb500f1600fc0e3bbc5d02ffbad43c4433c58c94a5958246678440d175379f6b",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_of_zeroMean_finiteSecondMoment": "abc4d66710593dc592763ffb6c609b8055da95bef47cf4937fe532162a7e2ec6",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_absorbs_exp": "e925519c49b036d1939ed9e10613d9e6a91b0af4532bbe897c3afbcabab6b5e2",
+      "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction": "97a9d309890d00aa3cfdd33ec550fa4ccab621555156898ed5624ff892c81bc0",
+      "KrishnapurSarkarAnticoncentration.smallBall_secondMoment_bound": "3bacbd34d4bfbcd06fcc53a683fe98d760441cada96cddc7f928edb58e0bf9b7",
+      "KrishnapurSarkarAnticoncentration.symmetricPowerLaw_refutes_conjecture": "8f5b21bae9a000bd34bea71274320b695ecb18e542d7e0848d34f4b6f0ef9204"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "KrishnapurSarkarAnticoncentration"
+}
