@@ -64,7 +64,7 @@
       "path": "KrishnapurSarkarAnticoncentration/fidelity.json",
       "source_sha256": "30acd0371be88f84321bc69842a36a8a98076fd2dd7a913bd6a9dbddb4b10600",
       "source_lines": 308,
-      "reader_sha256": "e20ec9512ddb8f1ade666ea2dc081cd9842cd76a49126fd68f9254d768226223",
+      "reader_sha256": "c9bd5855f432fbef77f271abde3dbb24b25a68ad74c9d50b937364d7c7d61305",
       "reader_lines": 239,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },

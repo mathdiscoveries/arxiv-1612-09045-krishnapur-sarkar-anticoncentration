@@ -14,7 +14,7 @@
     "specification_definitions": 9,
     "compared_theorems": 7,
     "supporting": 0,
-    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, covering all 7 compared theorems."
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, covering all 7 compared theorems. Here scope.supporting is 0 because Verify.lean records no standalone #print axioms queries outside comparator.json; within comparator.json, the 7 compared claims comprise 5 main and 2 supporting."
   },
   "claims": [
     {
