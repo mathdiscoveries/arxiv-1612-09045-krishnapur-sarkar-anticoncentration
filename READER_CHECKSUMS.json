@@ -11,6 +11,48 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "KrishnapurSarkarAnticoncentration/Sufficiency.lean",
+      "source_sha256": "ce20d80d44261b130b5be09a5290a6769adef7689e1f7363c79a781fff3f588e",
+      "source_lines": 429,
+      "reader_sha256": "ce20d80d44261b130b5be09a5290a6769adef7689e1f7363c79a781fff3f588e",
+      "reader_lines": 429,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "abd3a84dd46d4e0aa9f2b3acd33508b50bc663f81529d83874f746be36b81e71",
+      "dossier_code_sha256": "700e572fe07504c7b7605180375d378f6abefe5602042dad49de2a4409bd4f73",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "KrishnapurSarkarAnticoncentration/fidelity-packet-record.json",
       "source_sha256": "17ac4efe96f3a5a2d7c282a6edc327eb7a9229c8b84d279329f9be15aae7cd66",
       "source_lines": 120,
@@ -22,31 +64,31 @@
       "path": "KrishnapurSarkarAnticoncentration/fidelity.json",
       "source_sha256": "30acd0371be88f84321bc69842a36a8a98076fd2dd7a913bd6a9dbddb4b10600",
       "source_lines": 308,
-      "reader_sha256": "4e1e1f8efecb7a324d79ed378154801088ad878af1cce743f3e9ecf8510eab78",
-      "reader_lines": 238,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "e20ec9512ddb8f1ade666ea2dc081cd9842cd76a49126fd68f9254d768226223",
+      "reader_lines": 239,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "KrishnapurSarkarAnticoncentration/receipt.json",
-      "source_sha256": "80a7b1077113f6d06ae39ab26382bcfaea67fed4fa999cf27da89982dad568aa",
-      "source_lines": 1443,
-      "reader_sha256": "c86de8cb5e2029482a78583fa35430214fe4993371f3035e8823cf4c76084d4d",
+      "source_sha256": "87ef77e8fae73b25017fe8a9c4083cdc91879384980eb6c458ae8329f4f3c11f",
+      "source_lines": 1453,
+      "reader_sha256": "4465ba22df7121ef36809a4cc1e545db05ade809512ef2f816f7082d235b6783",
       "reader_lines": 1319,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "30f98791043fe00aca77de20cea037c18e2a95a68d7606685d43ac45e630c728",
+      "source_sha256": "ed8dc0fbf29c119ab6ca37e3358f5d0ef95bc5477af0557c62aa1824b638086d",
       "source_lines": 52,
-      "reader_sha256": "d5f7800e2a09d5e024ecaec2dfbc26b61407c0fa4c8fa3d8c1fa591356277c0b",
+      "reader_sha256": "b8be59a02feb1af817112f38a025b03eeed884ba1456e472a0ff9abb6da0463a",
       "reader_lines": 54,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c2c93c3d8497325e8d2de6eed35f534023dd1d0f9cadff66281eba52d1c13796",
+      "source_sha256": "18cef860ca320db9640af24fc474ff315c158477889eb0dbab17b09d6081319c",
       "source_lines": 111,
-      "reader_sha256": "36359c82c9e8fe28c48d568b5b79960b52be1df65add970c0df2d045c9729baa",
+      "reader_sha256": "9d596f8e12b8d46d9c567e928b32a07b556f8c3beb13bed2a540d0e5157049cb",
       "reader_lines": 110,
       "summary": "standalone reader metadata export"
     }

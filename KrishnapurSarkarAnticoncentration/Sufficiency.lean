@@ -301,8 +301,8 @@ theorem relAntiConc_of_zeroMean_finiteSecondMoment (μ : Measure ℝ) [IsProbabi
           congr 2; ring
 
 /-- At `γ = K √n` (`K ≥ 1 / 2`), rounding at `t = 5 √n` gives `D_γ(a) ≤ 5 √n`, absorbing
-`exp(-c γ²)` into `O(1 / D_γ(a))` and establishing Equation (1) for every centered law with
-finite second moment. -/
+`exp(-c γ²)` into `O(1 / D_γ(a))` and establishing Equation (1) for every nondegenerate
+centered law with finite second moment. -/
 theorem relAntiConc_sqrtScale_absorbs_exp (μ : Measure ℝ) [IsProbabilityMeasure μ]
     (hnd : IsNondegenerate μ) (h2 : HasFiniteSecondMoment μ) (h0 : HasZeroMean μ)
     (K : ℝ) (hK : 1 / 2 ≤ K) :

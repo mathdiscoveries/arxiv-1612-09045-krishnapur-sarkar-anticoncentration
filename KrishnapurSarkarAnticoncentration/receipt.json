@@ -185,7 +185,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "KrishnapurSarkarAnticoncentration/Sanity.lean",
   "source_files": 9,
-  "sources_sha256": "45972a30d561f46ab03a216b73b8cf63fa435bf88f83acc8b96a9b8ee9107b0f",
+  "sources_sha256": "ce1ba2cf73c46fb0eefeccc9c828eebab588abc682294e29869902170f53e1f5",
   "per_file_sha256": {
     "KrishnapurSarkarAnticoncentration.lean": "135cabc6f8084194320028beb5fa5d754fee087a009cf78e93414b6b16a57acf",
     "KrishnapurSarkarAnticoncentration/BasicBounds.lean": "31a5b797707835a3bfaf4bca542fac9eebcc36a506e7da1c75ff58a0b91a25b0",
@@ -194,7 +194,7 @@
     "KrishnapurSarkarAnticoncentration/LCDLayercake.lean": "7a485b1aca0eda98d6f8c6a4d662fb2e1776c3e3d1428935f0c8385c38a18f3b",
     "KrishnapurSarkarAnticoncentration/Necessity.lean": "b8854dd3994c7645fcd4a9b0274cf3f86c3a4e5faa7d20a5e693d9972422bbe6",
     "KrishnapurSarkarAnticoncentration/Sanity.lean": "784450d5c6ddeb73a3bcc0d02945a0df682953a5a92c5a32712a5089b9a8f0e7",
-    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "abd3a84dd46d4e0aa9f2b3acd33508b50bc663f81529d83874f746be36b81e71",
+    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "ce20d80d44261b130b5be09a5290a6769adef7689e1f7363c79a781fff3f588e",
     "KrishnapurSarkarAnticoncentration/Verify.lean": "b0197080f8434ecce9a2fea83efde6b9c71f77d15b174c60ad560626f2c5ccc5"
   },
   "inputs_sha256": {
@@ -205,7 +205,7 @@
     "KrishnapurSarkarAnticoncentration/FourierBound.lean": "6832fd559c5026df9c52f8178b42ff485aa94106f7ba1581885c349d5d710b4c",
     "KrishnapurSarkarAnticoncentration/LCDLayercake.lean": "7a485b1aca0eda98d6f8c6a4d662fb2e1776c3e3d1428935f0c8385c38a18f3b",
     "KrishnapurSarkarAnticoncentration/Necessity.lean": "b8854dd3994c7645fcd4a9b0274cf3f86c3a4e5faa7d20a5e693d9972422bbe6",
-    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "abd3a84dd46d4e0aa9f2b3acd33508b50bc663f81529d83874f746be36b81e71",
+    "KrishnapurSarkarAnticoncentration/Sufficiency.lean": "ce20d80d44261b130b5be09a5290a6769adef7689e1f7363c79a781fff3f588e",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "e2a29c65daaf78efac51c9bd5935cbca8aa2f62d1e3d8316fae97fee3c5a0bcf"
   },

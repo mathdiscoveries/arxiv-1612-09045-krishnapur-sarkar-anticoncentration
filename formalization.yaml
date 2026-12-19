@@ -101,7 +101,7 @@ alignment:
     - name: "relAntiConc_sqrtScale_absorbs_exp"
       informal: "Absorption of exp(-c gamma^2) at gamma = K sqrt(n) for every K >= 1/2 via rounding at t = 5 sqrt(n), establishing normalized Equation (1) (with unit-direction LCD) for every nondegenerate centered law with finite second moment."
     - name: "relAntiConc_sqrtScale_obstruction"
-      informal: "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then disjoint flat blocks violate both (A) and normalized Equation (1)."
+      informal: "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then for every C, c > 0 there exist n >= 1, a unit vector a, and a vector b violating both (A) and normalized Equation (1) (constructed via disjoint flat blocks in KrishnapurSarkarAnticoncentration/Necessity.lean)."
     - name: "relAntiConc_iff_zeroMean_finiteSecondMoment"
       informal: "Main Theorem: a nondegenerate real probability law satisfies parameterized relative anti-concentration with law-dependent constants C, c > 0 if and only if E[X^2] < infinity and E[X] = 0."
     - name: "symmetricPowerLaw_refutes_conjecture"

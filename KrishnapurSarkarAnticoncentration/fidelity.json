@@ -3,7 +3,7 @@
   "target": "KrishnapurSarkarAnticoncentration",
   "spec_module": "Challenge",
   "spec_sha256": "9b84675ccb1f5a537a765ec170154e70ea0a24803f74d8aefb72783725fdf787",
-  "sources_sha256": "45972a30d561f46ab03a216b73b8cf63fa435bf88f83acc8b96a9b8ee9107b0f",
+  "sources_sha256": "ce1ba2cf73c46fb0eefeccc9c828eebab588abc682294e29869902170f53e1f5",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -52,7 +52,7 @@
     },
     {
       "claim_id": "C4",
-      "informal_statement": "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then disjoint flat blocks violate both (A) and normalized Equation (1).",
+      "informal_statement": "Strong necessity and obstruction at every scale gamma = K sqrt(n) (K > 0): if a nondegenerate law fails E[X^2] < infinity or E[X] = 0, then for every C, c > 0 there exist n >= 1, a unit vector a, and a vector b violating both (A) and normalized Equation (1) (constructed via disjoint flat blocks in KrishnapurSarkarAnticoncentration/Necessity.lean).",
       "lean_theorem": "KrishnapurSarkarAnticoncentration.relAntiConc_sqrtScale_obstruction",
       "lean_statement_sha256": "97a9d309890d00aa3cfdd33ec550fa4ccab621555156898ed5624ff892c81bc0",
       "fidelity": "exact",
@@ -234,5 +234,6 @@
       "kind": "division_operator",
       "justification": "The coefficient 3/4 and exponent −(5/2) use real division by nonzero 4 and 2. The power branch has |x| ≥ 1, hence positive base, including at ±1. The other branch is zero."
     }
-  ]
+  ],
+  "shipped_source_files": 9
 }
