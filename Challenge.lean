@@ -109,7 +109,10 @@ theorem relAntiConc_iff_zeroMean_finiteSecondMoment (μ : Measure ℝ) [IsProbab
     (∃ C c : ℝ, SatisfiesRelAntiConc μ C c) ↔ HasFiniteSecondMoment μ ∧ HasZeroMean μ := by
   sorry
 
-/-- Explicit centered symmetric integrable counterexample to unrestricted Conjecture (1). -/
+/-- Explicit centered symmetric integrable nondegenerate probability measure (`(3/4)|x|^{-5/2}`
+on `|x| ≥ 1`) with infinite second moment that fails `SatisfiesRelAntiConc` (inequality `(A)`);
+combining its conjuncts with `relAntiConc_sqrtScale_obstruction` refutes normalized Equation (1) /
+unrestricted Conjecture (1) at every scale `γ = K √n` (`K > 0`). -/
 theorem symmetricPowerLaw_refutes_conjecture :
     IsProbabilityMeasure symmetricPowerLaw ∧ IsNondegenerate symmetricPowerLaw ∧
     Measure.map Neg.neg symmetricPowerLaw = symmetricPowerLaw ∧

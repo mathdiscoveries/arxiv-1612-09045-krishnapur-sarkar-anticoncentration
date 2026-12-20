@@ -1014,7 +1014,8 @@ theorem relAntiConc_sqrtScale_obstruction (μ : Measure ℝ) [IsProbabilityMeasu
 /-! ### Part 3: Headline Characterization (`relAntiConc_iff_zeroMean_finiteSecondMoment`) -/
 
 /-- Main Theorem: Exact moment characterization for parameterized relative anti-concentration
-(`arXiv:1612.09045v2`, Equation (1) and Theorem 7). -/
+(`arXiv:1612.09045v2`, Theorem 7 / inequality `(A)`; the `γ = K √n` Equation (1) bridge is proved
+separately in `relAntiConc_sqrtScale_absorbs_exp` and `relAntiConc_sqrtScale_obstruction`). -/
 theorem relAntiConc_iff_zeroMean_finiteSecondMoment (μ : Measure ℝ) [IsProbabilityMeasure μ]
     (hnd : IsNondegenerate μ) :
     (∃ C c : ℝ, SatisfiesRelAntiConc μ C c) ↔ HasFiniteSecondMoment μ ∧ HasZeroMean μ := by
@@ -1031,8 +1032,10 @@ theorem relAntiConc_iff_zeroMean_finiteSecondMoment (μ : Measure ℝ) [IsProbab
 
 /-! ### Part 4: Concrete Centered Symmetric Integrable Counterexample (`symmetricPowerLaw`) -/
 
-/-- Explicit counterexample to unrestricted Conjecture (1): the centered symmetric integrable
-density `(3/4)|x|^{-5/2}` on `|x| ≥ 1` has infinite variance and fails (A) and Equation (1). -/
+/-- Explicit centered symmetric integrable nondegenerate counterexample `(3/4)|x|^{-5/2}` on
+`|x| ≥ 1`: has infinite second moment and fails `SatisfiesRelAntiConc` (inequality `(A)`);
+combining its conjuncts with `relAntiConc_sqrtScale_obstruction` refutes normalized Equation (1) /
+unrestricted Conjecture (1) at every scale `γ = K √n` (`K > 0`). -/
 theorem symmetricPowerLaw_refutes_conjecture :
     IsProbabilityMeasure symmetricPowerLaw ∧
     IsNondegenerate symmetricPowerLaw ∧
