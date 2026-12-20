@@ -107,4 +107,4 @@ alignment:
     - name: "symmetricPowerLaw_refutes_conjecture"
       informal: "Explicit counterexample to the unrestricted normalized Conjecture (1): the centered symmetric integrable probability measure with density (3/4)|x|^{-5/2} on |x| >= 1 has infinite second moment and fails SatisfiesRelAntiConc (combining with relAntiConc_sqrtScale_obstruction refutes normalized Equation (1) at every scale K > 0)."
     - name: "relAntiConc_iIndepFun_eq_pi"
-      informal: "Supporting probability-space transfer: for any (Omega, P) and i.i.d. real random variables X_1, ..., X_n with common law mu, P(|sum a_i X_i| <= |sum b_i X_i|) equals the canonical Measure.pi probability."
+      informal: "Supporting probability-space transfer: for any Lean Type 0 probability space (Omega : Type, P) (universe fixed at Type, not universe-polymorphic) and i.i.d. real random variables X_1, ..., X_n with common law mu, P(|sum a_i X_i| <= |sum b_i X_i|) equals the canonical Measure.pi probability."

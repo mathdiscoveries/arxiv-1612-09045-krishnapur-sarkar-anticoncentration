@@ -120,7 +120,8 @@ theorem symmetricPowerLaw_refutes_conjecture :
     ¬ ∃ C c : ℝ, SatisfiesRelAntiConc symmetricPowerLaw C c := by
   sorry
 
-/-- General probability-space transfer for i.i.d. `X : Fin n → Ω → ℝ` with common law `μ`. -/
+/-- Probability-space transfer for any Lean `Type 0` space `(Ω : Type, ℙ)` and i.i.d.
+`X : Fin n → Ω → ℝ` with common law `μ` (universe fixed at `Type`, not universe-polymorphic). -/
 theorem relAntiConc_iIndepFun_eq_pi {Ω : Type} [MeasurableSpace Ω] (ℙ : Measure Ω)
     [IsProbabilityMeasure ℙ] (μ : Measure ℝ) [IsProbabilityMeasure μ]
     {n : ℕ} (X : Fin n → Ω → ℝ) (hmeas : ∀ i, AEMeasurable (X i) ℙ)

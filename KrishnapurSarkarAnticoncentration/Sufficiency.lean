@@ -27,8 +27,8 @@ Proves:
   generalization of Sodin's Theorem 7 removing symmetry and sub-exponentiality).
 - `relAntiConc_sqrtScale_absorbs_exp` (absorption of `exp(-c γ²)` into `O(1 / D_γ(a))`
   at `γ = K √n`, `K ≥ 1 / 2`, yielding Equation (1) of `arXiv:1612.09045v2`).
-- `relAntiConc_iIndepFun_eq_pi` (exact pushforward transfer from arbitrary probability
-  space `(Ω, ℙ)` with `iIndepFun X ℙ` to `Measure.pi (fun _ => μ)`).
+- `relAntiConc_iIndepFun_eq_pi` (exact pushforward transfer from any Lean `Type 0` probability
+  space `(Ω : Type, ℙ)` with `iIndepFun X ℙ` to `Measure.pi (fun _ => μ)`).
 -/
 
 @[expose] public section
@@ -399,8 +399,9 @@ theorem relAntiConc_sqrtScale_absorbs_exp (μ : Measure ℝ) [IsProbabilityMeasu
           (ENNReal.ofReal (Real.sqrt (euclidNormSq b)) + (essentialLCD (K * Real.sqrt (n : ℝ)) a)⁻¹) := by
         rw [← mul_assoc, ← ENNReal.ofReal_mul hC₁.le]
 
-/-- General probability-space transfer: for any `(Ω, ℙ)` and i.i.d. `X : Fin n → Ω → ℝ` with
-common law `μ`, the relative event probability equals the canonical `Measure.pi` probability. -/
+/-- Probability-space transfer: for any Lean `Type 0` probability space `(Ω : Type, ℙ)` (universe
+fixed at `Type`, not universe-polymorphic) and i.i.d. `X : Fin n → Ω → ℝ` with common law `μ`,
+the relative event probability equals the canonical `Measure.pi` probability. -/
 theorem relAntiConc_iIndepFun_eq_pi {Ω : Type} [MeasurableSpace Ω] (ℙ : Measure Ω)
     [IsProbabilityMeasure ℙ] (μ : Measure ℝ) [IsProbabilityMeasure μ]
     {n : ℕ} (X : Fin n → Ω → ℝ) (hmeas : ∀ i, AEMeasurable (X i) ℙ)

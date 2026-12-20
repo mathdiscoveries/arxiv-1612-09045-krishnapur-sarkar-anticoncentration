@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "KrishnapurSarkarAnticoncentration",
   "spec_module": "Challenge",
-  "sources_sha256": "9d9c74ebac970dc610ecb1a7cc4fe5dec6d5485dd769380e62dc30179dda983f",
+  "sources_sha256": "dfb0833463bc8af9b782be12d46fcc462cb76ef0ca0b551867bb28f423a25ca8",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",

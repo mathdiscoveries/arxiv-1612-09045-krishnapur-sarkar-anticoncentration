@@ -22,7 +22,7 @@ $$\mathbb{P}(|a \cdot X| \le |b \cdot X|) \le C\left(\|b\|_2 + \frac{1}{D_\gamma
 ### Supporting Compared Declarations (2 of 2)
 
 6. **`smallBall_secondMoment_bound`** — Supporting second-moment small-ball inequality (Equation (B)): under $\mathbb{E}[X_1^2] < \infty$ and $\mathbb{E}[X_1] = 0$, $\mathbb{E}[(1 + (v \cdot X)^2)\mathbf{1}_{|a \cdot X| \le h}] \le C(h + 1/D_\gamma(a) + e^{-c\gamma^2})$, supplying the core weighted estimate used to prove sufficiency.
-7. **`relAntiConc_iIndepFun_eq_pi`** — General probability-space transfer from arbitrary $(\Omega, \mathbb{P})$ with `iIndepFun X ℙ` and common law $\mu$ to `Measure.pi (fun _ => μ)`.
+7. **`relAntiConc_iIndepFun_eq_pi`** — Probability-space transfer from any Lean `Type 0` probability space $(\Omega : \texttt{Type}, \mathbb{P})$ (universe fixed at `Type`, not universe-polymorphic) with `iIndepFun X ℙ` and common law $\mu$ to `Measure.pi (fun _ => μ)`.
 
 ## Prior Work and Antecedents
 
