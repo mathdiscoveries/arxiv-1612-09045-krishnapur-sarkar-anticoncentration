@@ -18,12 +18,12 @@ sources:
   - title: "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
+    id: "https://doi.org/10.5281/zenodo.25463951"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
+    location: "https://doi.org/10.5281/zenodo.25463951"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 5 main results and 2 supporting declarations (7 of 7 compared declarations, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 5 main results and 2 supporting declarations (7 of 7 compared declarations, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration."
   - title: "A relative anti-concentration inequality"
     authors:
       - "Manjunath Krishnapur"
