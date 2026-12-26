@@ -32,6 +32,9 @@ The paper lists Theorem 3 (`smallBall_secondMoment_bound`) among its five main r
 - **Mark Rudelson and Roman Vershynin**, *Non-asymptotic theory of random matrices: extreme singular values*, `arXiv:1003.2990v2` (2010; Section 4 read): Theorem 4.2 bounds the concentration function of one linear form by its essential least common denominator.
 - **Omer Friedland and Sasha Sodin**, *Bounds on the concentration function in terms of the Diophantine approximation*, C. R. Math. Acad. Sci. Paris 345 (2007), no. 9, 513-518 (`arXiv:0706.2679v4` read in full; Theorem 1.1 bounds the concentration function of one linear form, and the lattice estimate here adapts its separation argument).
 - **Ken Söze**, *Real zeroes of random polynomials, II: Descartes' rule of signs and anti-concentration on the symmetric group*, `arXiv:1601.04858` (2016; Sections 1 and 3 read; Lemma 3 covers the pairs $\beta_i = 1$, $\alpha_i = i$ and $\beta_i = (-1)^i$, $\alpha_i = (-1)^i i$).
+- Galyna V. Livshyts, Konstantin Tikhomirov, Roman Vershynin, "The smallest singular value of inhomogeneous square random matrices" ([arXiv:1909.04219](https://arxiv.org/abs/1909.04219)).
+- Viet H. Do, Hoi H. Nguyen, Kiet H. Phan, Tuan Tran, Van H. Vu, "The anti-concentration phenomenon with respect to random permutations" ([arXiv:2512.21779](https://arxiv.org/abs/2512.21779)).
+- Achintya Raya Polavarapu, Manuel Fernandez, "Intermediate Singular Values of Random Matrices under Second-Moment and Anti-Concentration Assumptions" ([arXiv:2608.30722](https://arxiv.org/abs/2608.30722)).
 
 ## Repository Layout and Verification
 

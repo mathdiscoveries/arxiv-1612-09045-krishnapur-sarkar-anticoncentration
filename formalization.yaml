@@ -59,6 +59,40 @@ sources:
     location: "https://arxiv.org/abs/1601.04858"
     relationship: background
     note: "Sections 1 and 3 of arXiv:1601.04858v1 read; Lemma 3 covers the pairs beta_i = 1, alpha_i = i and beta_i = (-1)^i, alpha_i = (-1)^i i."
+  - title: "The smallest singular value of inhomogeneous square random matrices"
+    authors:
+      - "Galyna V. Livshyts"
+      - "Konstantin Tikhomirov"
+      - "Roman Vershynin"
+    id: "arXiv:1909.04219"
+    type: paper
+    location: "https://arxiv.org/abs/1909.04219"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The anti-concentration phenomenon with respect to random permutations"
+    authors:
+      - "Viet H. Do"
+      - "Hoi H. Nguyen"
+      - "Kiet H. Phan"
+      - "Tuan Tran"
+      - "Van H. Vu"
+    id: "arXiv:2512.21779"
+    type: paper
+    location: "https://arxiv.org/abs/2512.21779"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Intermediate Singular Values of Random Matrices under Second-Moment and Anti-Concentration Assumptions"
+    authors:
+      - "Achintya Raya Polavarapu"
+      - "Manuel Fernandez"
+    id: "arXiv:2608.30722"
+    type: paper
+    location: "https://arxiv.org/abs/2608.30722"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
