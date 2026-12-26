@@ -1,0 +1,500 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "weighted Fourier bound in every trial",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bound is at most the exp(-U/4) form",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "some trials have a vanishing factor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fourier_worst rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flat LCD formula, m=16, gamma=0.2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flat LCD formula, m=16, gamma=4.0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flat LCD formula, m=64, gamma=0.4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flat LCD formula, m=64, gamma=8.0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skew_ratio_12 rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skew_ratio_48 rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skew_ratio_192 rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skew_ratio_768 rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skewed ratios stay below one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "skew_worst rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "power-law transform agrees with its density",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quadrature reproduces the Cauchy distribution",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pair bracket contains the exact Cauchy value",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail bracket is ordered, m=16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail displayed endpoints round outward, m=16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail bracket is ordered, m=256",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail displayed endpoints round outward, m=256",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail bracket is ordered, m=4096",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail displayed endpoints round outward, m=4096",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail bracket is ordered, m=65536",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy-tail displayed endpoints round outward, m=65536",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "left side increases and right side decreases",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heavy_gap rounds outward upward",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "the (3,4)/5 vector has its first admissible t near 10/3",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "fourier_trials": {
+      "auxiliary": false,
+      "key": "fourier_trials",
+      "note": "weighted characteristic-function trials",
+      "ratio": null,
+      "raw": "396",
+      "tex": "396",
+      "word": "three hundred ninety-six"
+    },
+    "fourier_worst": {
+      "auxiliary": false,
+      "key": "fourier_worst",
+      "note": "outward-rounded upper bound on largest ratio over all trials",
+      "ratio": null,
+      "raw": "0.756",
+      "tex": "0.756",
+      "word": null
+    },
+    "fourier_zeros": {
+      "auxiliary": false,
+      "key": "fourier_zeros",
+      "note": "trials with a vanishing factor",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "heavy_factor_16": {
+      "auxiliary": false,
+      "key": "heavy_factor_16",
+      "note": "outward-rounded lower bound on low / (|b|+1/D), m=16",
+      "ratio": null,
+      "raw": "2.4",
+      "tex": "2.4",
+      "word": null
+    },
+    "heavy_factor_256": {
+      "auxiliary": false,
+      "key": "heavy_factor_256",
+      "note": "outward-rounded lower bound on low / (|b|+1/D), m=256",
+      "ratio": null,
+      "raw": "13.0",
+      "tex": "13.0",
+      "word": null
+    },
+    "heavy_factor_4096": {
+      "auxiliary": false,
+      "key": "heavy_factor_4096",
+      "note": "outward-rounded lower bound on low / (|b|+1/D), m=4096",
+      "ratio": null,
+      "raw": "56.5",
+      "tex": "56.5",
+      "word": null
+    },
+    "heavy_factor_65536": {
+      "auxiliary": false,
+      "key": "heavy_factor_65536",
+      "note": "outward-rounded lower bound on low / (|b|+1/D), m=65536",
+      "ratio": null,
+      "raw": "230.9",
+      "tex": "230.9",
+      "word": null
+    },
+    "heavy_gap": {
+      "auxiliary": false,
+      "key": "heavy_gap",
+      "note": "outward-rounded upper bound on unrounded bracket widths",
+      "ratio": null,
+      "raw": "0.008",
+      "tex": "0.008",
+      "word": null
+    },
+    "heavy_high_16": {
+      "auxiliary": false,
+      "key": "heavy_high_16",
+      "note": "outward-rounded upper end of computed bracket, m=16",
+      "ratio": null,
+      "raw": "0.829",
+      "tex": "0.829",
+      "word": null
+    },
+    "heavy_high_256": {
+      "auxiliary": false,
+      "key": "heavy_high_256",
+      "note": "outward-rounded upper end of computed bracket, m=256",
+      "ratio": null,
+      "raw": "0.949",
+      "tex": "0.949",
+      "word": null
+    },
+    "heavy_high_4096": {
+      "auxiliary": false,
+      "key": "heavy_high_4096",
+      "note": "outward-rounded upper end of computed bracket, m=4096",
+      "ratio": null,
+      "raw": "0.987",
+      "tex": "0.987",
+      "word": null
+    },
+    "heavy_high_65536": {
+      "auxiliary": false,
+      "key": "heavy_high_65536",
+      "note": "outward-rounded upper end of computed bracket, m=65536",
+      "ratio": null,
+      "raw": "0.997",
+      "tex": "0.997",
+      "word": null
+    },
+    "heavy_low_16": {
+      "auxiliary": false,
+      "key": "heavy_low_16",
+      "note": "outward-rounded lower end of computed bracket, m=16",
+      "ratio": null,
+      "raw": "0.82",
+      "tex": "0.820",
+      "word": null
+    },
+    "heavy_low_256": {
+      "auxiliary": false,
+      "key": "heavy_low_256",
+      "note": "outward-rounded lower end of computed bracket, m=256",
+      "ratio": null,
+      "raw": "0.945",
+      "tex": "0.945",
+      "word": null
+    },
+    "heavy_low_4096": {
+      "auxiliary": false,
+      "key": "heavy_low_4096",
+      "note": "outward-rounded lower end of computed bracket, m=4096",
+      "ratio": null,
+      "raw": "0.985",
+      "tex": "0.985",
+      "word": null
+    },
+    "heavy_low_65536": {
+      "auxiliary": false,
+      "key": "heavy_low_65536",
+      "note": "outward-rounded lower end of computed bracket, m=65536",
+      "ratio": null,
+      "raw": "0.995",
+      "tex": "0.995",
+      "word": null
+    },
+    "heavy_rhs_16": {
+      "auxiliary": false,
+      "key": "heavy_rhs_16",
+      "note": "|b| + 1/D, m=16",
+      "ratio": null,
+      "raw": "0.3375",
+      "tex": "0.3375",
+      "word": null
+    },
+    "heavy_rhs_256": {
+      "auxiliary": false,
+      "key": "heavy_rhs_256",
+      "note": "|b| + 1/D, m=256",
+      "ratio": null,
+      "raw": "0.07265625",
+      "tex": "0.0727",
+      "word": null
+    },
+    "heavy_rhs_4096": {
+      "auxiliary": false,
+      "key": "heavy_rhs_4096",
+      "note": "|b| + 1/D, m=4096",
+      "ratio": null,
+      "raw": "0.017431640625",
+      "tex": "0.0174",
+      "word": null
+    },
+    "heavy_rhs_65536": {
+      "auxiliary": false,
+      "key": "heavy_rhs_65536",
+      "note": "|b| + 1/D, m=65536",
+      "ratio": null,
+      "raw": "0.0043121337890625",
+      "tex": "0.0043",
+      "word": null
+    },
+    "lcd_demo": {
+      "auxiliary": false,
+      "key": "lcd_demo",
+      "note": "essential LCD of (3/5, 4/5) at accuracy 0.45, sampled",
+      "ratio": null,
+      "raw": "3.335",
+      "tex": "3.33",
+      "word": null
+    },
+    "skew_floor_12": {
+      "auxiliary": false,
+      "key": "skew_floor_12",
+      "note": "exact probability at the smallest |b|, n=12",
+      "ratio": null,
+      "raw": "0.23844603634269843",
+      "tex": "0.2384",
+      "word": null
+    },
+    "skew_floor_192": {
+      "auxiliary": false,
+      "key": "skew_floor_192",
+      "note": "exact probability at the smallest |b|, n=192",
+      "ratio": null,
+      "raw": "0.060982605785777994",
+      "tex": "0.0610",
+      "word": null
+    },
+    "skew_floor_48": {
+      "auxiliary": false,
+      "key": "skew_floor_48",
+      "note": "exact probability at the smallest |b|, n=48",
+      "ratio": null,
+      "raw": "0.12141073323530104",
+      "tex": "0.1214",
+      "word": null
+    },
+    "skew_floor_768": {
+      "auxiliary": false,
+      "key": "skew_floor_768",
+      "note": "exact probability at the smallest |b|, n=768",
+      "ratio": null,
+      "raw": "0.03052606178387487",
+      "tex": "0.0305",
+      "word": null
+    },
+    "skew_lcd_12": {
+      "auxiliary": false,
+      "key": "skew_lcd_12",
+      "note": "reciprocal essential LCD, n=12",
+      "ratio": null,
+      "raw": "0.3175426480542942",
+      "tex": "0.3175",
+      "word": null
+    },
+    "skew_lcd_192": {
+      "auxiliary": false,
+      "key": "skew_lcd_192",
+      "note": "reciprocal essential LCD, n=192",
+      "ratio": null,
+      "raw": "0.07938566201357355",
+      "tex": "0.0794",
+      "word": null
+    },
+    "skew_lcd_48": {
+      "auxiliary": false,
+      "key": "skew_lcd_48",
+      "note": "reciprocal essential LCD, n=48",
+      "ratio": null,
+      "raw": "0.1587713240271471",
+      "tex": "0.1588",
+      "word": null
+    },
+    "skew_lcd_768": {
+      "auxiliary": false,
+      "key": "skew_lcd_768",
+      "note": "reciprocal essential LCD, n=768",
+      "ratio": null,
+      "raw": "0.03969283100678678",
+      "tex": "0.0397",
+      "word": null
+    },
+    "skew_points": {
+      "auxiliary": false,
+      "key": "skew_points",
+      "note": "pairs (n, |b|) for the skewed law",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "skew_quarter_12": {
+      "auxiliary": false,
+      "key": "skew_quarter_12",
+      "note": "exact probability at |b| = 1/4, n=12",
+      "ratio": null,
+      "raw": "0.24133629132867054",
+      "tex": "0.2413",
+      "word": null
+    },
+    "skew_quarter_192": {
+      "auxiliary": false,
+      "key": "skew_quarter_192",
+      "note": "exact probability at |b| = 1/4, n=192",
+      "ratio": null,
+      "raw": "0.16872574042593927",
+      "tex": "0.1687",
+      "word": null
+    },
+    "skew_quarter_48": {
+      "auxiliary": false,
+      "key": "skew_quarter_48",
+      "note": "exact probability at |b| = 1/4, n=48",
+      "ratio": null,
+      "raw": "0.17839877278418748",
+      "tex": "0.1784",
+      "word": null
+    },
+    "skew_quarter_768": {
+      "auxiliary": false,
+      "key": "skew_quarter_768",
+      "note": "exact probability at |b| = 1/4, n=768",
+      "ratio": null,
+      "raw": "0.1628676336702576",
+      "tex": "0.1629",
+      "word": null
+    },
+    "skew_ratio_12": {
+      "auxiliary": false,
+      "key": "skew_ratio_12",
+      "note": "outward-rounded upper bound on ratio to |b| + 1/D, n=12",
+      "ratio": null,
+      "raw": "0.751",
+      "tex": "0.751",
+      "word": null
+    },
+    "skew_ratio_192": {
+      "auxiliary": false,
+      "key": "skew_ratio_192",
+      "note": "outward-rounded upper bound on ratio to |b| + 1/D, n=192",
+      "ratio": null,
+      "raw": "0.766",
+      "tex": "0.766",
+      "word": null
+    },
+    "skew_ratio_48": {
+      "auxiliary": false,
+      "key": "skew_ratio_48",
+      "note": "outward-rounded upper bound on ratio to |b| + 1/D, n=48",
+      "ratio": null,
+      "raw": "0.764",
+      "tex": "0.764",
+      "word": null
+    },
+    "skew_ratio_768": {
+      "auxiliary": false,
+      "key": "skew_ratio_768",
+      "note": "outward-rounded upper bound on ratio to |b| + 1/D, n=768",
+      "ratio": null,
+      "raw": "0.765",
+      "tex": "0.765",
+      "word": null
+    },
+    "skew_worst": {
+      "auxiliary": false,
+      "key": "skew_worst",
+      "note": "outward-rounded upper bound on ratio to |b| + 1/D over grid",
+      "ratio": null,
+      "raw": "0.766",
+      "tex": "0.766",
+      "word": null
+    }
+  }
+}
