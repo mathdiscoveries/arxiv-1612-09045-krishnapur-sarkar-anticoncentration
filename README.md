@@ -1,4 +1,4 @@
-# Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur–Sarkar Conjecture (1)
+# Krishnapur-Sarkar Relative Anti-Concentration Characterization (arXiv:1612.09045)
 
 Pure-kernel Lean 4.35 + Mathlib formalization proving **5 of 5** main results and **2** supporting declarations (**7 of 7** compared declarations in `comparator.json`) unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds the 7 Palomar Comparator `sorry` placeholders).
 
@@ -56,4 +56,4 @@ lake build KrishnapurSarkarAnticoncentration Solution KrishnapurSarkarAnticoncen
 ```
 Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

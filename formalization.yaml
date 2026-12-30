@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)"
+  name: "Krishnapur-Sarkar Relative Anti-Concentration Characterization (arXiv:1612.09045)"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization proving 5 of 5 main results and 2 supporting declarations (7 of 7 compared declarations unconditionally; zero sorry in the proved solution and library, zero native_decide, standard axioms only). Resolving the input-law characterization for Krishnapur and Sarkar's normalized relative anti-concentration inequality (arXiv:1612.09045v2, Equation (1) with unit-direction LCD and Theorem 7), we prove that for i.i.d. real random variables with a fixed nondegenerate law, law-dependent constants C, c > 0 satisfy P(|a·X| <= |b·X|) <= C(||b|| + 1/D_gamma(a) + exp(-c gamma^2)) for all n >= 1, unit a, vector b, and gamma > 0 if and only if E[X_1] = 0 and E[X_1^2] < infinity. Sufficiency removes symmetry and sub-exponentiality from Theorem 7 and absorbs exp(-c gamma^2) into O(1/D_gamma(a)) at gamma = K sqrt(n) for K >= 1/2. Necessity refutes the unrestricted normalized conjecture at every K > 0 whenever E[X_1^2] = infinity or E[X_1] != 0, including the centered symmetric density (3/4)|x|^{-5/2} on |x| >= 1. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1612-09045-krishnapur-sarkar-anticoncentration"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["60G50", "60E15"]
 
 sources:
-  - title: "Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1)"
+  - title: "Krishnapur-Sarkar Relative Anti-Concentration Characterization (arXiv:1612.09045)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25463951"
